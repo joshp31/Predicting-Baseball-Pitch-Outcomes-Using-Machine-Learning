@@ -1,0 +1,24 @@
+STATCAST DATA QUALITY AND TARGET ANALYSIS
+============================================================
+
+SAMPLE COUNT
+------------------------------------------------------------
+Total samples: 4,284,433
+Total columns: 35
+
+MISSING VALUES
+------------------------------------------------------------
+Total missing values: 16,924,714
+Columns containing missing values: 17
+
+DUPLICATE PITCHES
+------------------------------------------------------------
+Completely duplicated rows: 0
+Duplicate pitch identifiers: 0
+
+TARGET DISTRIBUTION
+------------------------------------------------------------
+Samples with valid target: 4,270,386
+Samples missing target: 14,047
+Class 0: 2,192,313 samples (51.34%) - Negative run expectancy change
+Class 1: 2,078,073 samples (48.66%) - Nonnegative run expectancy change
