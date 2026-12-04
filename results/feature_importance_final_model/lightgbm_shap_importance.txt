@@ -1,0 +1,121 @@
+LIGHTGBM SHAP FEATURE IMPORTANCE
+=======================================================
+
+Model: Final LightGBM Classifier
+Importance method: SHAP (TreeExplainer)
+SHAP output: Class 1
+Classification threshold: 0.46
+Testing observations sampled: 5,000
+Random state: 42
+
+FEATURE IMPORTANCE DEFINITIONS
+-------------------------------------------------------
+Mean absolute SHAP: Average absolute contribution of a feature to the model output.
+Larger values indicate greater influence on model predictions.
+Positive SHAP values push predictions toward class 1.
+Negative SHAP values push predictions toward class 0.
+Categorical feature contributions are aggregated across their one-hot encoded columns.
+
+SHAP FEATURE IMPORTANCE RANKINGS
+-------------------------------------------------------
+  1. plate_x
+     Mean absolute SHAP: 1.038894
+
+  2. plate_z
+     Mean absolute SHAP: 1.017946
+
+  3. pfx_x
+     Mean absolute SHAP: 0.114623
+
+  4. pfx_z
+     Mean absolute SHAP: 0.114151
+
+  5. strikes
+     Mean absolute SHAP: 0.100975
+
+  6. pitch_type
+     Mean absolute SHAP: 0.077670
+
+  7. total_movement
+     Mean absolute SHAP: 0.042938
+
+  8. stand
+     Mean absolute SHAP: 0.039799
+
+  9. pitch_number
+     Mean absolute SHAP: 0.030243
+
+ 10. release_spin_rate
+     Mean absolute SHAP: 0.030067
+
+ 11. spin_axis
+     Mean absolute SHAP: 0.027490
+
+ 12. inning
+     Mean absolute SHAP: 0.026489
+
+ 13. release_speed
+     Mean absolute SHAP: 0.026216
+
+ 14. velocity_difference
+     Mean absolute SHAP: 0.024675
+
+ 15. effective_speed
+     Mean absolute SHAP: 0.024580
+
+ 16. balls
+     Mean absolute SHAP: 0.022837
+
+ 17. two_strikes
+     Mean absolute SHAP: 0.019498
+
+ 18. movement_difference
+     Mean absolute SHAP: 0.019441
+
+ 19. count
+     Mean absolute SHAP: 0.019431
+
+ 20. outs_when_up
+     Mean absolute SHAP: 0.018567
+
+ 21. previous_pitch_type
+     Mean absolute SHAP: 0.017656
+
+ 22. previous_release_speed
+     Mean absolute SHAP: 0.017535
+
+ 23. previous_total_movement
+     Mean absolute SHAP: 0.016242
+
+ 24. on_3b
+     Mean absolute SHAP: 0.014405
+
+ 25. release_extension
+     Mean absolute SHAP: 0.012443
+
+ 26. p_throws
+     Mean absolute SHAP: 0.012393
+
+ 27. handedness_matchup
+     Mean absolute SHAP: 0.012011
+
+ 28. same_pitch_type
+     Mean absolute SHAP: 0.010588
+
+ 29. runners_on_base
+     Mean absolute SHAP: 0.010352
+
+ 30. runners_in_scoring_position
+     Mean absolute SHAP: 0.007285
+
+ 31. on_1b
+     Mean absolute SHAP: 0.004504
+
+ 32. on_2b
+     Mean absolute SHAP: 0.001923
+
+ 33. three_balls
+     Mean absolute SHAP: 0.000231
+
+ 34. bases_loaded
+     Mean absolute SHAP: 0.000000

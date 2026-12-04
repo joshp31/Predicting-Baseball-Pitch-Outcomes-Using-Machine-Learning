@@ -1,0 +1,1729 @@
+base_state,outs_when_up,count,pitch_category,handedness_matchup,sample_size
+Bases Empty,0,0-0,Breaking,Opposite,36639
+Bases Empty,0,0-0,Breaking,Straight,35120
+Bases Empty,0,0-0,Fastball,Opposite,97042
+Bases Empty,0,0-0,Fastball,Straight,81481
+Bases Empty,0,0-0,Offspeed,Opposite,10647
+Bases Empty,0,0-0,Offspeed,Straight,2218
+Bases Empty,0,0-1,Breaking,Opposite,18646
+Bases Empty,0,0-1,Breaking,Straight,26722
+Bases Empty,0,0-1,Fastball,Opposite,36935
+Bases Empty,0,0-1,Fastball,Straight,31882
+Bases Empty,0,0-1,Offspeed,Opposite,16319
+Bases Empty,0,0-1,Offspeed,Straight,3258
+Bases Empty,0,0-2,Breaking,Opposite,12223
+Bases Empty,0,0-2,Breaking,Straight,16313
+Bases Empty,0,0-2,Fastball,Opposite,17711
+Bases Empty,0,0-2,Fastball,Straight,12857
+Bases Empty,0,0-2,Offspeed,Opposite,6932
+Bases Empty,0,0-2,Offspeed,Straight,2120
+Bases Empty,0,1-0,Breaking,Opposite,10937
+Bases Empty,0,1-0,Breaking,Straight,11990
+Bases Empty,0,1-0,Fastball,Opposite,35669
+Bases Empty,0,1-0,Fastball,Straight,29144
+Bases Empty,0,1-0,Offspeed,Opposite,8288
+Bases Empty,0,1-0,Offspeed,Straight,1544
+Bases Empty,0,1-1,Breaking,Opposite,15054
+Bases Empty,0,1-1,Breaking,Straight,18598
+Bases Empty,0,1-1,Fastball,Opposite,28720
+Bases Empty,0,1-1,Fastball,Straight,24677
+Bases Empty,0,1-1,Offspeed,Opposite,13504
+Bases Empty,0,1-1,Offspeed,Straight,3035
+Bases Empty,0,1-2,Breaking,Opposite,18617
+Bases Empty,0,1-2,Breaking,Straight,21439
+Bases Empty,0,1-2,Fastball,Opposite,26192
+Bases Empty,0,1-2,Fastball,Straight,20450
+Bases Empty,0,1-2,Offspeed,Opposite,10266
+Bases Empty,0,1-2,Offspeed,Straight,3716
+Bases Empty,0,2-0,Breaking,Opposite,2201
+Bases Empty,0,2-0,Breaking,Straight,2086
+Bases Empty,0,2-0,Fastball,Opposite,14599
+Bases Empty,0,2-0,Fastball,Straight,11254
+Bases Empty,0,2-0,Offspeed,Opposite,1560
+Bases Empty,0,2-0,Offspeed,Straight,355
+Bases Empty,0,2-1,Breaking,Opposite,6308
+Bases Empty,0,2-1,Breaking,Straight,6258
+Bases Empty,0,2-1,Fastball,Opposite,18721
+Bases Empty,0,2-1,Fastball,Straight,15079
+Bases Empty,0,2-1,Offspeed,Opposite,4861
+Bases Empty,0,2-1,Offspeed,Straight,1235
+Bases Empty,0,2-2,Breaking,Opposite,15175
+Bases Empty,0,2-2,Breaking,Straight,14877
+Bases Empty,0,2-2,Fastball,Opposite,24625
+Bases Empty,0,2-2,Fastball,Straight,19763
+Bases Empty,0,2-2,Offspeed,Opposite,8357
+Bases Empty,0,2-2,Offspeed,Straight,3156
+Bases Empty,0,3-0,Breaking,Opposite,102
+Bases Empty,0,3-0,Breaking,Straight,81
+Bases Empty,0,3-0,Fastball,Opposite,5535
+Bases Empty,0,3-0,Fastball,Straight,3879
+Bases Empty,0,3-0,Offspeed,Opposite,41
+Bases Empty,0,3-0,Offspeed,Straight,30
+Bases Empty,0,3-1,Breaking,Opposite,1258
+Bases Empty,0,3-1,Breaking,Straight,954
+Bases Empty,0,3-1,Fastball,Opposite,10669
+Bases Empty,0,3-1,Fastball,Straight,7651
+Bases Empty,0,3-1,Offspeed,Opposite,666
+Bases Empty,0,3-1,Offspeed,Straight,185
+Bases Empty,0,3-2,Breaking,Opposite,6396
+Bases Empty,0,3-2,Breaking,Straight,5325
+Bases Empty,0,3-2,Fastball,Opposite,19879
+Bases Empty,0,3-2,Fastball,Straight,15365
+Bases Empty,0,3-2,Offspeed,Opposite,3090
+Bases Empty,0,3-2,Offspeed,Straight,1131
+Bases Empty,1,0-0,Breaking,Opposite,31758
+Bases Empty,1,0-0,Breaking,Straight,29208
+Bases Empty,1,0-0,Fastball,Opposite,62679
+Bases Empty,1,0-0,Fastball,Straight,54879
+Bases Empty,1,0-0,Offspeed,Opposite,10544
+Bases Empty,1,0-0,Offspeed,Straight,1846
+Bases Empty,1,0-1,Breaking,Opposite,13504
+Bases Empty,1,0-1,Breaking,Straight,19272
+Bases Empty,1,0-1,Fastball,Opposite,26170
+Bases Empty,1,0-1,Fastball,Straight,23212
+Bases Empty,1,0-1,Offspeed,Opposite,12265
+Bases Empty,1,0-1,Offspeed,Straight,2514
+Bases Empty,1,0-2,Breaking,Opposite,8902
+Bases Empty,1,0-2,Breaking,Straight,12345
+Bases Empty,1,0-2,Fastball,Opposite,12851
+Bases Empty,1,0-2,Fastball,Straight,10079
+Bases Empty,1,0-2,Offspeed,Opposite,4872
+Bases Empty,1,0-2,Offspeed,Straight,1583
+Bases Empty,1,1-0,Breaking,Opposite,9517
+Bases Empty,1,1-0,Breaking,Straight,9762
+Bases Empty,1,1-0,Fastball,Opposite,23703
+Bases Empty,1,1-0,Fastball,Straight,19822
+Bases Empty,1,1-0,Offspeed,Opposite,7543
+Bases Empty,1,1-0,Offspeed,Straight,1417
+Bases Empty,1,1-1,Breaking,Opposite,11085
+Bases Empty,1,1-1,Breaking,Straight,12921
+Bases Empty,1,1-1,Fastball,Opposite,21213
+Bases Empty,1,1-1,Fastball,Straight,18115
+Bases Empty,1,1-1,Offspeed,Opposite,9833
+Bases Empty,1,1-1,Offspeed,Straight,2274
+Bases Empty,1,1-2,Breaking,Opposite,13389
+Bases Empty,1,1-2,Breaking,Straight,15638
+Bases Empty,1,1-2,Fastball,Opposite,19201
+Bases Empty,1,1-2,Fastball,Straight,15231
+Bases Empty,1,1-2,Offspeed,Opposite,7424
+Bases Empty,1,1-2,Offspeed,Straight,2716
+Bases Empty,1,2-0,Breaking,Opposite,2106
+Bases Empty,1,2-0,Breaking,Straight,1849
+Bases Empty,1,2-0,Fastball,Opposite,10574
+Bases Empty,1,2-0,Fastball,Straight,7609
+Bases Empty,1,2-0,Offspeed,Opposite,1575
+Bases Empty,1,2-0,Offspeed,Straight,366
+Bases Empty,1,2-1,Breaking,Opposite,5320
+Bases Empty,1,2-1,Breaking,Straight,4803
+Bases Empty,1,2-1,Fastball,Opposite,13489
+Bases Empty,1,2-1,Fastball,Straight,10497
+Bases Empty,1,2-1,Offspeed,Opposite,3948
+Bases Empty,1,2-1,Offspeed,Straight,1067
+Bases Empty,1,2-2,Breaking,Opposite,11373
+Bases Empty,1,2-2,Breaking,Straight,11038
+Bases Empty,1,2-2,Fastball,Opposite,17940
+Bases Empty,1,2-2,Fastball,Straight,14561
+Bases Empty,1,2-2,Offspeed,Opposite,6312
+Bases Empty,1,2-2,Offspeed,Straight,2510
+Bases Empty,1,3-0,Breaking,Opposite,88
+Bases Empty,1,3-0,Breaking,Straight,58
+Bases Empty,1,3-0,Fastball,Opposite,4348
+Bases Empty,1,3-0,Fastball,Straight,2730
+Bases Empty,1,3-0,Offspeed,Opposite,42
+Bases Empty,1,3-0,Offspeed,Straight,11
+Bases Empty,1,3-1,Breaking,Opposite,1127
+Bases Empty,1,3-1,Breaking,Straight,865
+Bases Empty,1,3-1,Fastball,Opposite,7797
+Bases Empty,1,3-1,Fastball,Straight,5306
+Bases Empty,1,3-1,Offspeed,Opposite,694
+Bases Empty,1,3-1,Offspeed,Straight,203
+Bases Empty,1,3-2,Breaking,Opposite,5416
+Bases Empty,1,3-2,Breaking,Straight,4380
+Bases Empty,1,3-2,Fastball,Opposite,14181
+Bases Empty,1,3-2,Fastball,Straight,10905
+Bases Empty,1,3-2,Offspeed,Opposite,2710
+Bases Empty,1,3-2,Offspeed,Straight,953
+Bases Empty,2,0-0,Breaking,Opposite,25157
+Bases Empty,2,0-0,Breaking,Straight,24498
+Bases Empty,2,0-0,Fastball,Opposite,47968
+Bases Empty,2,0-0,Fastball,Straight,42930
+Bases Empty,2,0-0,Offspeed,Opposite,9326
+Bases Empty,2,0-0,Offspeed,Straight,1694
+Bases Empty,2,0-1,Breaking,Opposite,10612
+Bases Empty,2,0-1,Breaking,Straight,15715
+Bases Empty,2,0-1,Fastball,Opposite,20270
+Bases Empty,2,0-1,Fastball,Straight,18382
+Bases Empty,2,0-1,Offspeed,Opposite,9664
+Bases Empty,2,0-1,Offspeed,Straight,2064
+Bases Empty,2,0-2,Breaking,Opposite,6837
+Bases Empty,2,0-2,Breaking,Straight,9665
+Bases Empty,2,0-2,Fastball,Opposite,10232
+Bases Empty,2,0-2,Fastball,Straight,8149
+Bases Empty,2,0-2,Offspeed,Opposite,3744
+Bases Empty,2,0-2,Offspeed,Straight,1236
+Bases Empty,2,1-0,Breaking,Opposite,7659
+Bases Empty,2,1-0,Breaking,Straight,8255
+Bases Empty,2,1-0,Fastball,Opposite,18321
+Bases Empty,2,1-0,Fastball,Straight,15774
+Bases Empty,2,1-0,Offspeed,Opposite,6361
+Bases Empty,2,1-0,Offspeed,Straight,1152
+Bases Empty,2,1-1,Breaking,Opposite,8764
+Bases Empty,2,1-1,Breaking,Straight,10648
+Bases Empty,2,1-1,Fastball,Opposite,16888
+Bases Empty,2,1-1,Fastball,Straight,14696
+Bases Empty,2,1-1,Offspeed,Opposite,7901
+Bases Empty,2,1-1,Offspeed,Straight,1947
+Bases Empty,2,1-2,Breaking,Opposite,10595
+Bases Empty,2,1-2,Breaking,Straight,12470
+Bases Empty,2,1-2,Fastball,Opposite,15073
+Bases Empty,2,1-2,Fastball,Straight,12398
+Bases Empty,2,1-2,Offspeed,Opposite,5928
+Bases Empty,2,1-2,Offspeed,Straight,2073
+Bases Empty,2,2-0,Breaking,Opposite,1950
+Bases Empty,2,2-0,Breaking,Straight,1728
+Bases Empty,2,2-0,Fastball,Opposite,8145
+Bases Empty,2,2-0,Fastball,Straight,6110
+Bases Empty,2,2-0,Offspeed,Opposite,1406
+Bases Empty,2,2-0,Offspeed,Straight,321
+Bases Empty,2,2-1,Breaking,Opposite,4392
+Bases Empty,2,2-1,Breaking,Straight,4052
+Bases Empty,2,2-1,Fastball,Opposite,10797
+Bases Empty,2,2-1,Fastball,Straight,8842
+Bases Empty,2,2-1,Offspeed,Opposite,3164
+Bases Empty,2,2-1,Offspeed,Straight,895
+Bases Empty,2,2-2,Breaking,Opposite,9105
+Bases Empty,2,2-2,Breaking,Straight,9197
+Bases Empty,2,2-2,Fastball,Opposite,14553
+Bases Empty,2,2-2,Fastball,Straight,11839
+Bases Empty,2,2-2,Offspeed,Opposite,5108
+Bases Empty,2,2-2,Offspeed,Straight,2101
+Bases Empty,2,3-0,Breaking,Opposite,103
+Bases Empty,2,3-0,Breaking,Straight,74
+Bases Empty,2,3-0,Fastball,Opposite,3462
+Bases Empty,2,3-0,Fastball,Straight,2294
+Bases Empty,2,3-0,Offspeed,Opposite,57
+Bases Empty,2,3-0,Offspeed,Straight,22
+Bases Empty,2,3-1,Breaking,Opposite,1086
+Bases Empty,2,3-1,Breaking,Straight,852
+Bases Empty,2,3-1,Fastball,Opposite,6155
+Bases Empty,2,3-1,Fastball,Straight,4413
+Bases Empty,2,3-1,Offspeed,Opposite,750
+Bases Empty,2,3-1,Offspeed,Straight,150
+Bases Empty,2,3-2,Breaking,Opposite,4700
+Bases Empty,2,3-2,Breaking,Straight,4080
+Bases Empty,2,3-2,Fastball,Opposite,11253
+Bases Empty,2,3-2,Fastball,Straight,9076
+Bases Empty,2,3-2,Offspeed,Opposite,2363
+Bases Empty,2,3-2,Offspeed,Straight,834
+Runners on 1B,0,0-0,Breaking,Opposite,8054
+Runners on 1B,0,0-0,Breaking,Straight,8371
+Runners on 1B,0,0-0,Fastball,Opposite,21749
+Runners on 1B,0,0-0,Fastball,Straight,19193
+Runners on 1B,0,0-0,Offspeed,Opposite,4365
+Runners on 1B,0,0-0,Offspeed,Straight,662
+Runners on 1B,0,0-1,Breaking,Opposite,3460
+Runners on 1B,0,0-1,Breaking,Straight,5057
+Runners on 1B,0,0-1,Fastball,Opposite,8561
+Runners on 1B,0,0-1,Fastball,Straight,7908
+Runners on 1B,0,0-1,Offspeed,Opposite,3849
+Runners on 1B,0,0-1,Offspeed,Straight,745
+Runners on 1B,0,0-2,Breaking,Opposite,2604
+Runners on 1B,0,0-2,Breaking,Straight,3592
+Runners on 1B,0,0-2,Fastball,Opposite,4074
+Runners on 1B,0,0-2,Fastball,Straight,3295
+Runners on 1B,0,0-2,Offspeed,Opposite,1517
+Runners on 1B,0,0-2,Offspeed,Straight,479
+Runners on 1B,0,1-0,Breaking,Opposite,2579
+Runners on 1B,0,1-0,Breaking,Straight,2832
+Runners on 1B,0,1-0,Fastball,Opposite,7996
+Runners on 1B,0,1-0,Fastball,Straight,6697
+Runners on 1B,0,1-0,Offspeed,Opposite,2492
+Runners on 1B,0,1-0,Offspeed,Straight,438
+Runners on 1B,0,1-1,Breaking,Opposite,2982
+Runners on 1B,0,1-1,Breaking,Straight,3528
+Runners on 1B,0,1-1,Fastball,Opposite,6399
+Runners on 1B,0,1-1,Fastball,Straight,5474
+Runners on 1B,0,1-1,Offspeed,Opposite,2883
+Runners on 1B,0,1-1,Offspeed,Straight,587
+Runners on 1B,0,1-2,Breaking,Opposite,3565
+Runners on 1B,0,1-2,Breaking,Straight,4219
+Runners on 1B,0,1-2,Fastball,Opposite,5414
+Runners on 1B,0,1-2,Fastball,Straight,4344
+Runners on 1B,0,1-2,Offspeed,Opposite,2172
+Runners on 1B,0,1-2,Offspeed,Straight,760
+Runners on 1B,0,2-0,Breaking,Opposite,641
+Runners on 1B,0,2-0,Breaking,Straight,570
+Runners on 1B,0,2-0,Fastball,Opposite,3350
+Runners on 1B,0,2-0,Fastball,Straight,2398
+Runners on 1B,0,2-0,Offspeed,Opposite,501
+Runners on 1B,0,2-0,Offspeed,Straight,105
+Runners on 1B,0,2-1,Breaking,Opposite,1361
+Runners on 1B,0,2-1,Breaking,Straight,1267
+Runners on 1B,0,2-1,Fastball,Opposite,3813
+Runners on 1B,0,2-1,Fastball,Straight,2909
+Runners on 1B,0,2-1,Offspeed,Opposite,1150
+Runners on 1B,0,2-1,Offspeed,Straight,251
+Runners on 1B,0,2-2,Breaking,Opposite,2669
+Runners on 1B,0,2-2,Breaking,Straight,2764
+Runners on 1B,0,2-2,Fastball,Opposite,4617
+Runners on 1B,0,2-2,Fastball,Straight,3652
+Runners on 1B,0,2-2,Offspeed,Opposite,1610
+Runners on 1B,0,2-2,Offspeed,Straight,595
+Runners on 1B,0,3-0,Breaking,Opposite,43
+Runners on 1B,0,3-0,Breaking,Straight,21
+Runners on 1B,0,3-0,Fastball,Opposite,1386
+Runners on 1B,0,3-0,Fastball,Straight,905
+Runners on 1B,0,3-0,Offspeed,Opposite,12
+Runners on 1B,0,3-0,Offspeed,Straight,7
+Runners on 1B,0,3-1,Breaking,Opposite,310
+Runners on 1B,0,3-1,Breaking,Straight,218
+Runners on 1B,0,3-1,Fastball,Opposite,2312
+Runners on 1B,0,3-1,Fastball,Straight,1496
+Runners on 1B,0,3-1,Offspeed,Opposite,193
+Runners on 1B,0,3-1,Offspeed,Straight,54
+Runners on 1B,0,3-2,Breaking,Opposite,1194
+Runners on 1B,0,3-2,Breaking,Straight,927
+Runners on 1B,0,3-2,Fastball,Opposite,3642
+Runners on 1B,0,3-2,Fastball,Straight,2648
+Runners on 1B,0,3-2,Offspeed,Opposite,655
+Runners on 1B,0,3-2,Offspeed,Straight,200
+Runners on 1B,1,0-0,Breaking,Opposite,10590
+Runners on 1B,1,0-0,Breaking,Straight,11669
+Runners on 1B,1,0-0,Fastball,Opposite,25125
+Runners on 1B,1,0-0,Fastball,Straight,22882
+Runners on 1B,1,0-0,Offspeed,Opposite,5818
+Runners on 1B,1,0-0,Offspeed,Straight,931
+Runners on 1B,1,0-1,Breaking,Opposite,4236
+Runners on 1B,1,0-1,Breaking,Straight,6650
+Runners on 1B,1,0-1,Fastball,Opposite,10765
+Runners on 1B,1,0-1,Fastball,Straight,9872
+Runners on 1B,1,0-1,Offspeed,Opposite,4420
+Runners on 1B,1,0-1,Offspeed,Straight,902
+Runners on 1B,1,0-2,Breaking,Opposite,3078
+Runners on 1B,1,0-2,Breaking,Straight,4413
+Runners on 1B,1,0-2,Fastball,Opposite,5183
+Runners on 1B,1,0-2,Fastball,Straight,4191
+Runners on 1B,1,0-2,Offspeed,Opposite,1877
+Runners on 1B,1,0-2,Offspeed,Straight,578
+Runners on 1B,1,1-0,Breaking,Opposite,3158
+Runners on 1B,1,1-0,Breaking,Straight,3862
+Runners on 1B,1,1-0,Fastball,Opposite,9434
+Runners on 1B,1,1-0,Fastball,Straight,8017
+Runners on 1B,1,1-0,Offspeed,Opposite,3230
+Runners on 1B,1,1-0,Offspeed,Straight,549
+Runners on 1B,1,1-1,Breaking,Opposite,3485
+Runners on 1B,1,1-1,Breaking,Straight,4471
+Runners on 1B,1,1-1,Fastball,Opposite,7866
+Runners on 1B,1,1-1,Fastball,Straight,6894
+Runners on 1B,1,1-1,Offspeed,Opposite,3454
+Runners on 1B,1,1-1,Offspeed,Straight,731
+Runners on 1B,1,1-2,Breaking,Opposite,4207
+Runners on 1B,1,1-2,Breaking,Straight,5334
+Runners on 1B,1,1-2,Fastball,Opposite,6712
+Runners on 1B,1,1-2,Fastball,Straight,5494
+Runners on 1B,1,1-2,Offspeed,Opposite,2601
+Runners on 1B,1,1-2,Offspeed,Straight,894
+Runners on 1B,1,2-0,Breaking,Opposite,907
+Runners on 1B,1,2-0,Breaking,Straight,823
+Runners on 1B,1,2-0,Fastball,Opposite,3744
+Runners on 1B,1,2-0,Fastball,Straight,2887
+Runners on 1B,1,2-0,Offspeed,Opposite,750
+Runners on 1B,1,2-0,Offspeed,Straight,153
+Runners on 1B,1,2-1,Breaking,Opposite,1752
+Runners on 1B,1,2-1,Breaking,Straight,1758
+Runners on 1B,1,2-1,Fastball,Opposite,4524
+Runners on 1B,1,2-1,Fastball,Straight,3640
+Runners on 1B,1,2-1,Offspeed,Opposite,1458
+Runners on 1B,1,2-1,Offspeed,Straight,357
+Runners on 1B,1,2-2,Breaking,Opposite,3328
+Runners on 1B,1,2-2,Breaking,Straight,3484
+Runners on 1B,1,2-2,Fastball,Opposite,5538
+Runners on 1B,1,2-2,Fastball,Straight,4620
+Runners on 1B,1,2-2,Offspeed,Opposite,1976
+Runners on 1B,1,2-2,Offspeed,Straight,759
+Runners on 1B,1,3-0,Breaking,Opposite,46
+Runners on 1B,1,3-0,Breaking,Straight,40
+Runners on 1B,1,3-0,Fastball,Opposite,1662
+Runners on 1B,1,3-0,Fastball,Straight,1100
+Runners on 1B,1,3-0,Offspeed,Opposite,21
+Runners on 1B,1,3-0,Offspeed,Straight,5
+Runners on 1B,1,3-1,Breaking,Opposite,468
+Runners on 1B,1,3-1,Breaking,Straight,349
+Runners on 1B,1,3-1,Fastball,Opposite,2599
+Runners on 1B,1,3-1,Fastball,Straight,1846
+Runners on 1B,1,3-1,Offspeed,Opposite,318
+Runners on 1B,1,3-1,Offspeed,Straight,80
+Runners on 1B,1,3-2,Breaking,Opposite,1651
+Runners on 1B,1,3-2,Breaking,Straight,1379
+Runners on 1B,1,3-2,Fastball,Opposite,4136
+Runners on 1B,1,3-2,Fastball,Straight,3359
+Runners on 1B,1,3-2,Offspeed,Opposite,880
+Runners on 1B,1,3-2,Offspeed,Straight,296
+Runners on 1B,2,0-0,Breaking,Opposite,11306
+Runners on 1B,2,0-0,Breaking,Straight,12704
+Runners on 1B,2,0-0,Fastball,Opposite,25458
+Runners on 1B,2,0-0,Fastball,Straight,22905
+Runners on 1B,2,0-0,Offspeed,Opposite,5719
+Runners on 1B,2,0-0,Offspeed,Straight,879
+Runners on 1B,2,0-1,Breaking,Opposite,4525
+Runners on 1B,2,0-1,Breaking,Straight,7142
+Runners on 1B,2,0-1,Fastball,Opposite,10697
+Runners on 1B,2,0-1,Fastball,Straight,9822
+Runners on 1B,2,0-1,Offspeed,Opposite,4189
+Runners on 1B,2,0-1,Offspeed,Straight,787
+Runners on 1B,2,0-2,Breaking,Opposite,3068
+Runners on 1B,2,0-2,Breaking,Straight,4542
+Runners on 1B,2,0-2,Fastball,Opposite,5072
+Runners on 1B,2,0-2,Fastball,Straight,4222
+Runners on 1B,2,0-2,Offspeed,Opposite,1712
+Runners on 1B,2,0-2,Offspeed,Straight,516
+Runners on 1B,2,1-0,Breaking,Opposite,3436
+Runners on 1B,2,1-0,Breaking,Straight,4088
+Runners on 1B,2,1-0,Fastball,Opposite,9469
+Runners on 1B,2,1-0,Fastball,Straight,8207
+Runners on 1B,2,1-0,Offspeed,Opposite,3085
+Runners on 1B,2,1-0,Offspeed,Straight,569
+Runners on 1B,2,1-1,Breaking,Opposite,3551
+Runners on 1B,2,1-1,Breaking,Straight,4814
+Runners on 1B,2,1-1,Fastball,Opposite,7999
+Runners on 1B,2,1-1,Fastball,Straight,7034
+Runners on 1B,2,1-1,Offspeed,Opposite,3319
+Runners on 1B,2,1-1,Offspeed,Straight,738
+Runners on 1B,2,1-2,Breaking,Opposite,4417
+Runners on 1B,2,1-2,Breaking,Straight,5561
+Runners on 1B,2,1-2,Fastball,Opposite,6528
+Runners on 1B,2,1-2,Fastball,Straight,5413
+Runners on 1B,2,1-2,Offspeed,Opposite,2409
+Runners on 1B,2,1-2,Offspeed,Straight,842
+Runners on 1B,2,2-0,Breaking,Opposite,1015
+Runners on 1B,2,2-0,Breaking,Straight,894
+Runners on 1B,2,2-0,Fastball,Opposite,3598
+Runners on 1B,2,2-0,Fastball,Straight,2973
+Runners on 1B,2,2-0,Offspeed,Opposite,817
+Runners on 1B,2,2-0,Offspeed,Straight,179
+Runners on 1B,2,2-1,Breaking,Opposite,1831
+Runners on 1B,2,2-1,Breaking,Straight,1798
+Runners on 1B,2,2-1,Fastball,Opposite,4537
+Runners on 1B,2,2-1,Fastball,Straight,3905
+Runners on 1B,2,2-1,Offspeed,Opposite,1449
+Runners on 1B,2,2-1,Offspeed,Straight,368
+Runners on 1B,2,2-2,Breaking,Opposite,3449
+Runners on 1B,2,2-2,Breaking,Straight,3728
+Runners on 1B,2,2-2,Fastball,Opposite,5582
+Runners on 1B,2,2-2,Fastball,Straight,4767
+Runners on 1B,2,2-2,Offspeed,Opposite,1923
+Runners on 1B,2,2-2,Offspeed,Straight,821
+Runners on 1B,2,3-0,Breaking,Opposite,58
+Runners on 1B,2,3-0,Breaking,Straight,42
+Runners on 1B,2,3-0,Fastball,Opposite,1585
+Runners on 1B,2,3-0,Fastball,Straight,1152
+Runners on 1B,2,3-0,Offspeed,Opposite,50
+Runners on 1B,2,3-0,Offspeed,Straight,15
+Runners on 1B,2,3-1,Breaking,Opposite,532
+Runners on 1B,2,3-1,Breaking,Straight,425
+Runners on 1B,2,3-1,Fastball,Opposite,2460
+Runners on 1B,2,3-1,Fastball,Straight,1841
+Runners on 1B,2,3-1,Offspeed,Opposite,333
+Runners on 1B,2,3-1,Offspeed,Straight,87
+Runners on 1B,2,3-2,Breaking,Opposite,1874
+Runners on 1B,2,3-2,Breaking,Straight,1663
+Runners on 1B,2,3-2,Fastball,Opposite,3898
+Runners on 1B,2,3-2,Fastball,Straight,3424
+Runners on 1B,2,3-2,Offspeed,Opposite,900
+Runners on 1B,2,3-2,Offspeed,Straight,319
+Runners on 1B and 2B,0,0-0,Breaking,Opposite,2536
+Runners on 1B and 2B,0,0-0,Breaking,Straight,2890
+Runners on 1B and 2B,0,0-0,Fastball,Opposite,4529
+Runners on 1B and 2B,0,0-0,Fastball,Straight,4312
+Runners on 1B and 2B,0,0-0,Offspeed,Opposite,1306
+Runners on 1B and 2B,0,0-0,Offspeed,Straight,228
+Runners on 1B and 2B,0,0-1,Breaking,Opposite,961
+Runners on 1B and 2B,0,0-1,Breaking,Straight,1443
+Runners on 1B and 2B,0,0-1,Fastball,Opposite,1954
+Runners on 1B and 2B,0,0-1,Fastball,Straight,1904
+Runners on 1B and 2B,0,0-1,Offspeed,Opposite,884
+Runners on 1B and 2B,0,0-1,Offspeed,Straight,187
+Runners on 1B and 2B,0,0-2,Breaking,Opposite,637
+Runners on 1B and 2B,0,0-2,Breaking,Straight,890
+Runners on 1B and 2B,0,0-2,Fastball,Opposite,920
+Runners on 1B and 2B,0,0-2,Fastball,Straight,806
+Runners on 1B and 2B,0,0-2,Offspeed,Opposite,349
+Runners on 1B and 2B,0,0-2,Offspeed,Straight,111
+Runners on 1B and 2B,0,1-0,Breaking,Opposite,680
+Runners on 1B and 2B,0,1-0,Breaking,Straight,781
+Runners on 1B and 2B,0,1-0,Fastball,Opposite,1918
+Runners on 1B and 2B,0,1-0,Fastball,Straight,1782
+Runners on 1B and 2B,0,1-0,Offspeed,Opposite,631
+Runners on 1B and 2B,0,1-0,Offspeed,Straight,101
+Runners on 1B and 2B,0,1-1,Breaking,Opposite,736
+Runners on 1B and 2B,0,1-1,Breaking,Straight,926
+Runners on 1B and 2B,0,1-1,Fastball,Opposite,1580
+Runners on 1B and 2B,0,1-1,Fastball,Straight,1457
+Runners on 1B and 2B,0,1-1,Offspeed,Opposite,672
+Runners on 1B and 2B,0,1-1,Offspeed,Straight,156
+Runners on 1B and 2B,0,1-2,Breaking,Opposite,926
+Runners on 1B and 2B,0,1-2,Breaking,Straight,1087
+Runners on 1B and 2B,0,1-2,Fastball,Opposite,1280
+Runners on 1B and 2B,0,1-2,Fastball,Straight,1059
+Runners on 1B and 2B,0,1-2,Offspeed,Opposite,531
+Runners on 1B and 2B,0,1-2,Offspeed,Straight,206
+Runners on 1B and 2B,0,2-0,Breaking,Opposite,177
+Runners on 1B and 2B,0,2-0,Breaking,Straight,160
+Runners on 1B and 2B,0,2-0,Fastball,Opposite,809
+Runners on 1B and 2B,0,2-0,Fastball,Straight,684
+Runners on 1B and 2B,0,2-0,Offspeed,Opposite,151
+Runners on 1B and 2B,0,2-0,Offspeed,Straight,32
+Runners on 1B and 2B,0,2-1,Breaking,Opposite,336
+Runners on 1B and 2B,0,2-1,Breaking,Straight,385
+Runners on 1B and 2B,0,2-1,Fastball,Opposite,935
+Runners on 1B and 2B,0,2-1,Fastball,Straight,797
+Runners on 1B and 2B,0,2-1,Offspeed,Opposite,268
+Runners on 1B and 2B,0,2-1,Offspeed,Straight,64
+Runners on 1B and 2B,0,2-2,Breaking,Opposite,747
+Runners on 1B and 2B,0,2-2,Breaking,Straight,764
+Runners on 1B and 2B,0,2-2,Fastball,Opposite,1162
+Runners on 1B and 2B,0,2-2,Fastball,Straight,967
+Runners on 1B and 2B,0,2-2,Offspeed,Opposite,419
+Runners on 1B and 2B,0,2-2,Offspeed,Straight,148
+Runners on 1B and 2B,0,3-0,Breaking,Opposite,4
+Runners on 1B and 2B,0,3-0,Breaking,Straight,8
+Runners on 1B and 2B,0,3-0,Fastball,Opposite,356
+Runners on 1B and 2B,0,3-0,Fastball,Straight,268
+Runners on 1B and 2B,0,3-0,Offspeed,Opposite,6
+Runners on 1B and 2B,0,3-0,Offspeed,Straight,1
+Runners on 1B and 2B,0,3-1,Breaking,Opposite,78
+Runners on 1B and 2B,0,3-1,Breaking,Straight,65
+Runners on 1B and 2B,0,3-1,Fastball,Opposite,525
+Runners on 1B and 2B,0,3-1,Fastball,Straight,422
+Runners on 1B and 2B,0,3-1,Offspeed,Opposite,66
+Runners on 1B and 2B,0,3-1,Offspeed,Straight,16
+Runners on 1B and 2B,0,3-2,Breaking,Opposite,314
+Runners on 1B and 2B,0,3-2,Breaking,Straight,291
+Runners on 1B and 2B,0,3-2,Fastball,Opposite,852
+Runners on 1B and 2B,0,3-2,Fastball,Straight,718
+Runners on 1B and 2B,0,3-2,Offspeed,Opposite,157
+Runners on 1B and 2B,0,3-2,Offspeed,Straight,28
+Runners on 1B and 2B,1,0-0,Breaking,Opposite,4569
+Runners on 1B and 2B,1,0-0,Breaking,Straight,5062
+Runners on 1B and 2B,1,0-0,Fastball,Opposite,7163
+Runners on 1B and 2B,1,0-0,Fastball,Straight,7441
+Runners on 1B and 2B,1,0-0,Offspeed,Opposite,2269
+Runners on 1B and 2B,1,0-0,Offspeed,Straight,406
+Runners on 1B and 2B,1,0-1,Breaking,Opposite,1694
+Runners on 1B and 2B,1,0-1,Breaking,Straight,2486
+Runners on 1B and 2B,1,0-1,Fastball,Opposite,3396
+Runners on 1B and 2B,1,0-1,Fastball,Straight,3451
+Runners on 1B and 2B,1,0-1,Offspeed,Opposite,1506
+Runners on 1B and 2B,1,0-1,Offspeed,Straight,300
+Runners on 1B and 2B,1,0-2,Breaking,Opposite,1183
+Runners on 1B and 2B,1,0-2,Breaking,Straight,1674
+Runners on 1B and 2B,1,0-2,Fastball,Opposite,1696
+Runners on 1B and 2B,1,0-2,Fastball,Straight,1441
+Runners on 1B and 2B,1,0-2,Offspeed,Opposite,650
+Runners on 1B and 2B,1,0-2,Offspeed,Straight,228
+Runners on 1B and 2B,1,1-0,Breaking,Opposite,1203
+Runners on 1B and 2B,1,1-0,Breaking,Straight,1599
+Runners on 1B and 2B,1,1-0,Fastball,Opposite,3075
+Runners on 1B and 2B,1,1-0,Fastball,Straight,3031
+Runners on 1B and 2B,1,1-0,Offspeed,Opposite,1117
+Runners on 1B and 2B,1,1-0,Offspeed,Straight,230
+Runners on 1B and 2B,1,1-1,Breaking,Opposite,1329
+Runners on 1B and 2B,1,1-1,Breaking,Straight,1740
+Runners on 1B and 2B,1,1-1,Fastball,Opposite,2644
+Runners on 1B and 2B,1,1-1,Fastball,Straight,2524
+Runners on 1B and 2B,1,1-1,Offspeed,Opposite,1147
+Runners on 1B and 2B,1,1-1,Offspeed,Straight,293
+Runners on 1B and 2B,1,1-2,Breaking,Opposite,1666
+Runners on 1B and 2B,1,1-2,Breaking,Straight,2061
+Runners on 1B and 2B,1,1-2,Fastball,Opposite,2293
+Runners on 1B and 2B,1,1-2,Fastball,Straight,2021
+Runners on 1B and 2B,1,1-2,Offspeed,Opposite,855
+Runners on 1B and 2B,1,1-2,Offspeed,Straight,328
+Runners on 1B and 2B,1,2-0,Breaking,Opposite,342
+Runners on 1B and 2B,1,2-0,Breaking,Straight,341
+Runners on 1B and 2B,1,2-0,Fastball,Opposite,1318
+Runners on 1B and 2B,1,2-0,Fastball,Straight,1212
+Runners on 1B and 2B,1,2-0,Offspeed,Opposite,291
+Runners on 1B and 2B,1,2-0,Offspeed,Straight,72
+Runners on 1B and 2B,1,2-1,Breaking,Opposite,621
+Runners on 1B and 2B,1,2-1,Breaking,Straight,683
+Runners on 1B and 2B,1,2-1,Fastball,Opposite,1509
+Runners on 1B and 2B,1,2-1,Fastball,Straight,1522
+Runners on 1B and 2B,1,2-1,Offspeed,Opposite,490
+Runners on 1B and 2B,1,2-1,Offspeed,Straight,129
+Runners on 1B and 2B,1,2-2,Breaking,Opposite,1271
+Runners on 1B and 2B,1,2-2,Breaking,Straight,1395
+Runners on 1B and 2B,1,2-2,Fastball,Opposite,2012
+Runners on 1B and 2B,1,2-2,Fastball,Straight,1924
+Runners on 1B and 2B,1,2-2,Offspeed,Opposite,661
+Runners on 1B and 2B,1,2-2,Offspeed,Straight,276
+Runners on 1B and 2B,1,3-0,Breaking,Opposite,16
+Runners on 1B and 2B,1,3-0,Breaking,Straight,18
+Runners on 1B and 2B,1,3-0,Fastball,Opposite,631
+Runners on 1B and 2B,1,3-0,Fastball,Straight,470
+Runners on 1B and 2B,1,3-0,Offspeed,Opposite,13
+Runners on 1B and 2B,1,3-0,Offspeed,Straight,6
+Runners on 1B and 2B,1,3-1,Breaking,Opposite,187
+Runners on 1B and 2B,1,3-1,Breaking,Straight,157
+Runners on 1B and 2B,1,3-1,Fastball,Opposite,882
+Runners on 1B and 2B,1,3-1,Fastball,Straight,719
+Runners on 1B and 2B,1,3-1,Offspeed,Opposite,126
+Runners on 1B and 2B,1,3-1,Offspeed,Straight,32
+Runners on 1B and 2B,1,3-2,Breaking,Opposite,663
+Runners on 1B and 2B,1,3-2,Breaking,Straight,578
+Runners on 1B and 2B,1,3-2,Fastball,Opposite,1464
+Runners on 1B and 2B,1,3-2,Fastball,Straight,1382
+Runners on 1B and 2B,1,3-2,Offspeed,Opposite,318
+Runners on 1B and 2B,1,3-2,Offspeed,Straight,108
+Runners on 1B and 2B,2,0-0,Breaking,Opposite,5697
+Runners on 1B and 2B,2,0-0,Breaking,Straight,7019
+Runners on 1B and 2B,2,0-0,Fastball,Opposite,8558
+Runners on 1B and 2B,2,0-0,Fastball,Straight,8355
+Runners on 1B and 2B,2,0-0,Offspeed,Opposite,2608
+Runners on 1B and 2B,2,0-0,Offspeed,Straight,500
+Runners on 1B and 2B,2,0-1,Breaking,Opposite,2077
+Runners on 1B and 2B,2,0-1,Breaking,Straight,3422
+Runners on 1B and 2B,2,0-1,Fastball,Opposite,4371
+Runners on 1B and 2B,2,0-1,Fastball,Straight,4028
+Runners on 1B and 2B,2,0-1,Offspeed,Opposite,1575
+Runners on 1B and 2B,2,0-1,Offspeed,Straight,390
+Runners on 1B and 2B,2,0-2,Breaking,Opposite,1413
+Runners on 1B and 2B,2,0-2,Breaking,Straight,2155
+Runners on 1B and 2B,2,0-2,Fastball,Opposite,2105
+Runners on 1B and 2B,2,0-2,Fastball,Straight,1784
+Runners on 1B and 2B,2,0-2,Offspeed,Opposite,680
+Runners on 1B and 2B,2,0-2,Offspeed,Straight,241
+Runners on 1B and 2B,2,1-0,Breaking,Opposite,1670
+Runners on 1B and 2B,2,1-0,Breaking,Straight,2101
+Runners on 1B and 2B,2,1-0,Fastball,Opposite,3696
+Runners on 1B and 2B,2,1-0,Fastball,Straight,3565
+Runners on 1B and 2B,2,1-0,Offspeed,Opposite,1343
+Runners on 1B and 2B,2,1-0,Offspeed,Straight,266
+Runners on 1B and 2B,2,1-1,Breaking,Opposite,1701
+Runners on 1B and 2B,2,1-1,Breaking,Straight,2214
+Runners on 1B and 2B,2,1-1,Fastball,Opposite,3475
+Runners on 1B and 2B,2,1-1,Fastball,Straight,3215
+Runners on 1B and 2B,2,1-1,Offspeed,Opposite,1297
+Runners on 1B and 2B,2,1-1,Offspeed,Straight,354
+Runners on 1B and 2B,2,1-2,Breaking,Opposite,2113
+Runners on 1B and 2B,2,1-2,Breaking,Straight,2692
+Runners on 1B and 2B,2,1-2,Fastball,Opposite,3016
+Runners on 1B and 2B,2,1-2,Fastball,Straight,2513
+Runners on 1B and 2B,2,1-2,Offspeed,Opposite,967
+Runners on 1B and 2B,2,1-2,Offspeed,Straight,378
+Runners on 1B and 2B,2,2-0,Breaking,Opposite,524
+Runners on 1B and 2B,2,2-0,Breaking,Straight,482
+Runners on 1B and 2B,2,2-0,Fastball,Opposite,1470
+Runners on 1B and 2B,2,2-0,Fastball,Straight,1468
+Runners on 1B and 2B,2,2-0,Offspeed,Opposite,342
+Runners on 1B and 2B,2,2-0,Offspeed,Straight,83
+Runners on 1B and 2B,2,2-1,Breaking,Opposite,859
+Runners on 1B and 2B,2,2-1,Breaking,Straight,993
+Runners on 1B and 2B,2,2-1,Fastball,Opposite,2029
+Runners on 1B and 2B,2,2-1,Fastball,Straight,1854
+Runners on 1B and 2B,2,2-1,Offspeed,Opposite,598
+Runners on 1B and 2B,2,2-1,Offspeed,Straight,187
+Runners on 1B and 2B,2,2-2,Breaking,Opposite,1642
+Runners on 1B and 2B,2,2-2,Breaking,Straight,1947
+Runners on 1B and 2B,2,2-2,Fastball,Opposite,2550
+Runners on 1B and 2B,2,2-2,Fastball,Straight,2398
+Runners on 1B and 2B,2,2-2,Offspeed,Opposite,836
+Runners on 1B and 2B,2,2-2,Offspeed,Straight,339
+Runners on 1B and 2B,2,3-0,Breaking,Opposite,36
+Runners on 1B and 2B,2,3-0,Breaking,Straight,43
+Runners on 1B and 2B,2,3-0,Fastball,Opposite,690
+Runners on 1B and 2B,2,3-0,Fastball,Straight,575
+Runners on 1B and 2B,2,3-0,Offspeed,Opposite,28
+Runners on 1B and 2B,2,3-0,Offspeed,Straight,4
+Runners on 1B and 2B,2,3-1,Breaking,Opposite,304
+Runners on 1B and 2B,2,3-1,Breaking,Straight,284
+Runners on 1B and 2B,2,3-1,Fastball,Opposite,1110
+Runners on 1B and 2B,2,3-1,Fastball,Straight,895
+Runners on 1B and 2B,2,3-1,Offspeed,Opposite,182
+Runners on 1B and 2B,2,3-1,Offspeed,Straight,46
+Runners on 1B and 2B,2,3-2,Breaking,Opposite,978
+Runners on 1B and 2B,2,3-2,Breaking,Straight,913
+Runners on 1B and 2B,2,3-2,Fastball,Opposite,1944
+Runners on 1B and 2B,2,3-2,Fastball,Straight,1735
+Runners on 1B and 2B,2,3-2,Offspeed,Opposite,447
+Runners on 1B and 2B,2,3-2,Offspeed,Straight,161
+Runners on 1B and 2B and 3B,0,0-0,Breaking,Opposite,692
+Runners on 1B and 2B and 3B,0,0-0,Breaking,Straight,877
+Runners on 1B and 2B and 3B,0,0-0,Fastball,Opposite,1196
+Runners on 1B and 2B and 3B,0,0-0,Fastball,Straight,1153
+Runners on 1B and 2B and 3B,0,0-0,Offspeed,Opposite,339
+Runners on 1B and 2B and 3B,0,0-0,Offspeed,Straight,71
+Runners on 1B and 2B and 3B,0,0-1,Breaking,Opposite,304
+Runners on 1B and 2B and 3B,0,0-1,Breaking,Straight,443
+Runners on 1B and 2B and 3B,0,0-1,Fastball,Opposite,528
+Runners on 1B and 2B and 3B,0,0-1,Fastball,Straight,547
+Runners on 1B and 2B and 3B,0,0-1,Offspeed,Opposite,213
+Runners on 1B and 2B and 3B,0,0-1,Offspeed,Straight,34
+Runners on 1B and 2B and 3B,0,0-2,Breaking,Opposite,183
+Runners on 1B and 2B and 3B,0,0-2,Breaking,Straight,304
+Runners on 1B and 2B and 3B,0,0-2,Fastball,Opposite,282
+Runners on 1B and 2B and 3B,0,0-2,Fastball,Straight,244
+Runners on 1B and 2B and 3B,0,0-2,Offspeed,Opposite,82
+Runners on 1B and 2B and 3B,0,0-2,Offspeed,Straight,41
+Runners on 1B and 2B and 3B,0,1-0,Breaking,Opposite,180
+Runners on 1B and 2B and 3B,0,1-0,Breaking,Straight,248
+Runners on 1B and 2B and 3B,0,1-0,Fastball,Opposite,514
+Runners on 1B and 2B and 3B,0,1-0,Fastball,Straight,513
+Runners on 1B and 2B and 3B,0,1-0,Offspeed,Opposite,142
+Runners on 1B and 2B and 3B,0,1-0,Offspeed,Straight,29
+Runners on 1B and 2B and 3B,0,1-1,Breaking,Opposite,216
+Runners on 1B and 2B and 3B,0,1-1,Breaking,Straight,267
+Runners on 1B and 2B and 3B,0,1-1,Fastball,Opposite,437
+Runners on 1B and 2B and 3B,0,1-1,Fastball,Straight,421
+Runners on 1B and 2B and 3B,0,1-1,Offspeed,Opposite,161
+Runners on 1B and 2B and 3B,0,1-1,Offspeed,Straight,50
+Runners on 1B and 2B and 3B,0,1-2,Breaking,Opposite,266
+Runners on 1B and 2B and 3B,0,1-2,Breaking,Straight,334
+Runners on 1B and 2B and 3B,0,1-2,Fastball,Opposite,365
+Runners on 1B and 2B and 3B,0,1-2,Fastball,Straight,294
+Runners on 1B and 2B and 3B,0,1-2,Offspeed,Opposite,129
+Runners on 1B and 2B and 3B,0,1-2,Offspeed,Straight,46
+Runners on 1B and 2B and 3B,0,2-0,Breaking,Opposite,24
+Runners on 1B and 2B and 3B,0,2-0,Breaking,Straight,38
+Runners on 1B and 2B and 3B,0,2-0,Fastball,Opposite,234
+Runners on 1B and 2B and 3B,0,2-0,Fastball,Straight,207
+Runners on 1B and 2B and 3B,0,2-0,Offspeed,Opposite,21
+Runners on 1B and 2B and 3B,0,2-0,Offspeed,Straight,6
+Runners on 1B and 2B and 3B,0,2-1,Breaking,Opposite,86
+Runners on 1B and 2B and 3B,0,2-1,Breaking,Straight,95
+Runners on 1B and 2B and 3B,0,2-1,Fastball,Opposite,243
+Runners on 1B and 2B and 3B,0,2-1,Fastball,Straight,244
+Runners on 1B and 2B and 3B,0,2-1,Offspeed,Opposite,66
+Runners on 1B and 2B and 3B,0,2-1,Offspeed,Straight,20
+Runners on 1B and 2B and 3B,0,2-2,Breaking,Opposite,209
+Runners on 1B and 2B and 3B,0,2-2,Breaking,Straight,195
+Runners on 1B and 2B and 3B,0,2-2,Fastball,Opposite,318
+Runners on 1B and 2B and 3B,0,2-2,Fastball,Straight,271
+Runners on 1B and 2B and 3B,0,2-2,Offspeed,Opposite,128
+Runners on 1B and 2B and 3B,0,2-2,Offspeed,Straight,36
+Runners on 1B and 2B and 3B,0,3-0,Breaking,Opposite,0
+Runners on 1B and 2B and 3B,0,3-0,Breaking,Straight,3
+Runners on 1B and 2B and 3B,0,3-0,Fastball,Opposite,74
+Runners on 1B and 2B and 3B,0,3-0,Fastball,Straight,70
+Runners on 1B and 2B and 3B,0,3-0,Offspeed,Opposite,3
+Runners on 1B and 2B and 3B,0,3-0,Offspeed,Straight,0
+Runners on 1B and 2B and 3B,0,3-1,Breaking,Opposite,11
+Runners on 1B and 2B and 3B,0,3-1,Breaking,Straight,17
+Runners on 1B and 2B and 3B,0,3-1,Fastball,Opposite,129
+Runners on 1B and 2B and 3B,0,3-1,Fastball,Straight,129
+Runners on 1B and 2B and 3B,0,3-1,Offspeed,Opposite,11
+Runners on 1B and 2B and 3B,0,3-1,Offspeed,Straight,2
+Runners on 1B and 2B and 3B,0,3-2,Breaking,Opposite,61
+Runners on 1B and 2B and 3B,0,3-2,Breaking,Straight,66
+Runners on 1B and 2B and 3B,0,3-2,Fastball,Opposite,259
+Runners on 1B and 2B and 3B,0,3-2,Fastball,Straight,214
+Runners on 1B and 2B and 3B,0,3-2,Offspeed,Opposite,32
+Runners on 1B and 2B and 3B,0,3-2,Offspeed,Straight,19
+Runners on 1B and 2B and 3B,1,0-0,Breaking,Opposite,1530
+Runners on 1B and 2B and 3B,1,0-0,Breaking,Straight,1780
+Runners on 1B and 2B and 3B,1,0-0,Fastball,Opposite,2515
+Runners on 1B and 2B and 3B,1,0-0,Fastball,Straight,2618
+Runners on 1B and 2B and 3B,1,0-0,Offspeed,Opposite,748
+Runners on 1B and 2B and 3B,1,0-0,Offspeed,Straight,147
+Runners on 1B and 2B and 3B,1,0-1,Breaking,Opposite,589
+Runners on 1B and 2B and 3B,1,0-1,Breaking,Straight,898
+Runners on 1B and 2B and 3B,1,0-1,Fastball,Opposite,1236
+Runners on 1B and 2B and 3B,1,0-1,Fastball,Straight,1217
+Runners on 1B and 2B and 3B,1,0-1,Offspeed,Opposite,444
+Runners on 1B and 2B and 3B,1,0-1,Offspeed,Straight,107
+Runners on 1B and 2B and 3B,1,0-2,Breaking,Opposite,438
+Runners on 1B and 2B and 3B,1,0-2,Breaking,Straight,559
+Runners on 1B and 2B and 3B,1,0-2,Fastball,Opposite,619
+Runners on 1B and 2B and 3B,1,0-2,Fastball,Straight,517
+Runners on 1B and 2B and 3B,1,0-2,Offspeed,Opposite,201
+Runners on 1B and 2B and 3B,1,0-2,Offspeed,Straight,65
+Runners on 1B and 2B and 3B,1,1-0,Breaking,Opposite,405
+Runners on 1B and 2B and 3B,1,1-0,Breaking,Straight,540
+Runners on 1B and 2B and 3B,1,1-0,Fastball,Opposite,1112
+Runners on 1B and 2B and 3B,1,1-0,Fastball,Straight,1089
+Runners on 1B and 2B and 3B,1,1-0,Offspeed,Opposite,341
+Runners on 1B and 2B and 3B,1,1-0,Offspeed,Straight,65
+Runners on 1B and 2B and 3B,1,1-1,Breaking,Opposite,478
+Runners on 1B and 2B and 3B,1,1-1,Breaking,Straight,596
+Runners on 1B and 2B and 3B,1,1-1,Fastball,Opposite,958
+Runners on 1B and 2B and 3B,1,1-1,Fastball,Straight,916
+Runners on 1B and 2B and 3B,1,1-1,Offspeed,Opposite,350
+Runners on 1B and 2B and 3B,1,1-1,Offspeed,Straight,93
+Runners on 1B and 2B and 3B,1,1-2,Breaking,Opposite,622
+Runners on 1B and 2B and 3B,1,1-2,Breaking,Straight,709
+Runners on 1B and 2B and 3B,1,1-2,Fastball,Opposite,844
+Runners on 1B and 2B and 3B,1,1-2,Fastball,Straight,738
+Runners on 1B and 2B and 3B,1,1-2,Offspeed,Opposite,315
+Runners on 1B and 2B and 3B,1,1-2,Offspeed,Straight,101
+Runners on 1B and 2B and 3B,1,2-0,Breaking,Opposite,84
+Runners on 1B and 2B and 3B,1,2-0,Breaking,Straight,96
+Runners on 1B and 2B and 3B,1,2-0,Fastball,Opposite,469
+Runners on 1B and 2B and 3B,1,2-0,Fastball,Straight,439
+Runners on 1B and 2B and 3B,1,2-0,Offspeed,Opposite,57
+Runners on 1B and 2B and 3B,1,2-0,Offspeed,Straight,17
+Runners on 1B and 2B and 3B,1,2-1,Breaking,Opposite,189
+Runners on 1B and 2B and 3B,1,2-1,Breaking,Straight,212
+Runners on 1B and 2B and 3B,1,2-1,Fastball,Opposite,590
+Runners on 1B and 2B and 3B,1,2-1,Fastball,Straight,538
+Runners on 1B and 2B and 3B,1,2-1,Offspeed,Opposite,126
+Runners on 1B and 2B and 3B,1,2-1,Offspeed,Straight,46
+Runners on 1B and 2B and 3B,1,2-2,Breaking,Opposite,471
+Runners on 1B and 2B and 3B,1,2-2,Breaking,Straight,474
+Runners on 1B and 2B and 3B,1,2-2,Fastball,Opposite,678
+Runners on 1B and 2B and 3B,1,2-2,Fastball,Straight,715
+Runners on 1B and 2B and 3B,1,2-2,Offspeed,Opposite,226
+Runners on 1B and 2B and 3B,1,2-2,Offspeed,Straight,88
+Runners on 1B and 2B and 3B,1,3-0,Breaking,Opposite,3
+Runners on 1B and 2B and 3B,1,3-0,Breaking,Straight,2
+Runners on 1B and 2B and 3B,1,3-0,Fastball,Opposite,178
+Runners on 1B and 2B and 3B,1,3-0,Fastball,Straight,146
+Runners on 1B and 2B and 3B,1,3-0,Offspeed,Opposite,2
+Runners on 1B and 2B and 3B,1,3-0,Offspeed,Straight,2
+Runners on 1B and 2B and 3B,1,3-1,Breaking,Opposite,27
+Runners on 1B and 2B and 3B,1,3-1,Breaking,Straight,25
+Runners on 1B and 2B and 3B,1,3-1,Fastball,Opposite,291
+Runners on 1B and 2B and 3B,1,3-1,Fastball,Straight,256
+Runners on 1B and 2B and 3B,1,3-1,Offspeed,Opposite,15
+Runners on 1B and 2B and 3B,1,3-1,Offspeed,Straight,5
+Runners on 1B and 2B and 3B,1,3-2,Breaking,Opposite,187
+Runners on 1B and 2B and 3B,1,3-2,Breaking,Straight,181
+Runners on 1B and 2B and 3B,1,3-2,Fastball,Opposite,531
+Runners on 1B and 2B and 3B,1,3-2,Fastball,Straight,509
+Runners on 1B and 2B and 3B,1,3-2,Offspeed,Opposite,67
+Runners on 1B and 2B and 3B,1,3-2,Offspeed,Straight,21
+Runners on 1B and 2B and 3B,2,0-0,Breaking,Opposite,1938
+Runners on 1B and 2B and 3B,2,0-0,Breaking,Straight,2366
+Runners on 1B and 2B and 3B,2,0-0,Fastball,Opposite,3196
+Runners on 1B and 2B and 3B,2,0-0,Fastball,Straight,3282
+Runners on 1B and 2B and 3B,2,0-0,Offspeed,Opposite,848
+Runners on 1B and 2B and 3B,2,0-0,Offspeed,Straight,183
+Runners on 1B and 2B and 3B,2,0-1,Breaking,Opposite,794
+Runners on 1B and 2B and 3B,2,0-1,Breaking,Straight,1169
+Runners on 1B and 2B and 3B,2,0-1,Fastball,Opposite,1621
+Runners on 1B and 2B and 3B,2,0-1,Fastball,Straight,1540
+Runners on 1B and 2B and 3B,2,0-1,Offspeed,Opposite,534
+Runners on 1B and 2B and 3B,2,0-1,Offspeed,Straight,150
+Runners on 1B and 2B and 3B,2,0-2,Breaking,Opposite,567
+Runners on 1B and 2B and 3B,2,0-2,Breaking,Straight,760
+Runners on 1B and 2B and 3B,2,0-2,Fastball,Opposite,830
+Runners on 1B and 2B and 3B,2,0-2,Fastball,Straight,730
+Runners on 1B and 2B and 3B,2,0-2,Offspeed,Opposite,229
+Runners on 1B and 2B and 3B,2,0-2,Offspeed,Straight,80
+Runners on 1B and 2B and 3B,2,1-0,Breaking,Opposite,474
+Runners on 1B and 2B and 3B,2,1-0,Breaking,Straight,688
+Runners on 1B and 2B and 3B,2,1-0,Fastball,Opposite,1446
+Runners on 1B and 2B and 3B,2,1-0,Fastball,Straight,1497
+Runners on 1B and 2B and 3B,2,1-0,Offspeed,Opposite,385
+Runners on 1B and 2B and 3B,2,1-0,Offspeed,Straight,112
+Runners on 1B and 2B and 3B,2,1-1,Breaking,Opposite,521
+Runners on 1B and 2B and 3B,2,1-1,Breaking,Straight,818
+Runners on 1B and 2B and 3B,2,1-1,Fastball,Opposite,1276
+Runners on 1B and 2B and 3B,2,1-1,Fastball,Straight,1326
+Runners on 1B and 2B and 3B,2,1-1,Offspeed,Opposite,467
+Runners on 1B and 2B and 3B,2,1-1,Offspeed,Straight,103
+Runners on 1B and 2B and 3B,2,1-2,Breaking,Opposite,752
+Runners on 1B and 2B and 3B,2,1-2,Breaking,Straight,986
+Runners on 1B and 2B and 3B,2,1-2,Fastball,Opposite,1053
+Runners on 1B and 2B and 3B,2,1-2,Fastball,Straight,1042
+Runners on 1B and 2B and 3B,2,1-2,Offspeed,Opposite,355
+Runners on 1B and 2B and 3B,2,1-2,Offspeed,Straight,137
+Runners on 1B and 2B and 3B,2,2-0,Breaking,Opposite,105
+Runners on 1B and 2B and 3B,2,2-0,Breaking,Straight,108
+Runners on 1B and 2B and 3B,2,2-0,Fastball,Opposite,670
+Runners on 1B and 2B and 3B,2,2-0,Fastball,Straight,655
+Runners on 1B and 2B and 3B,2,2-0,Offspeed,Opposite,71
+Runners on 1B and 2B and 3B,2,2-0,Offspeed,Straight,16
+Runners on 1B and 2B and 3B,2,2-1,Breaking,Opposite,238
+Runners on 1B and 2B and 3B,2,2-1,Breaking,Straight,280
+Runners on 1B and 2B and 3B,2,2-1,Fastball,Opposite,837
+Runners on 1B and 2B and 3B,2,2-1,Fastball,Straight,743
+Runners on 1B and 2B and 3B,2,2-1,Offspeed,Opposite,148
+Runners on 1B and 2B and 3B,2,2-1,Offspeed,Straight,46
+Runners on 1B and 2B and 3B,2,2-2,Breaking,Opposite,619
+Runners on 1B and 2B and 3B,2,2-2,Breaking,Straight,721
+Runners on 1B and 2B and 3B,2,2-2,Fastball,Opposite,1001
+Runners on 1B and 2B and 3B,2,2-2,Fastball,Straight,940
+Runners on 1B and 2B and 3B,2,2-2,Offspeed,Opposite,263
+Runners on 1B and 2B and 3B,2,2-2,Offspeed,Straight,123
+Runners on 1B and 2B and 3B,2,3-0,Breaking,Opposite,4
+Runners on 1B and 2B and 3B,2,3-0,Breaking,Straight,11
+Runners on 1B and 2B and 3B,2,3-0,Fastball,Opposite,284
+Runners on 1B and 2B and 3B,2,3-0,Fastball,Straight,262
+Runners on 1B and 2B and 3B,2,3-0,Offspeed,Opposite,1
+Runners on 1B and 2B and 3B,2,3-0,Offspeed,Straight,3
+Runners on 1B and 2B and 3B,2,3-1,Breaking,Opposite,49
+Runners on 1B and 2B and 3B,2,3-1,Breaking,Straight,58
+Runners on 1B and 2B and 3B,2,3-1,Fastball,Opposite,493
+Runners on 1B and 2B and 3B,2,3-1,Fastball,Straight,385
+Runners on 1B and 2B and 3B,2,3-1,Offspeed,Opposite,29
+Runners on 1B and 2B and 3B,2,3-1,Offspeed,Straight,8
+Runners on 1B and 2B and 3B,2,3-2,Breaking,Opposite,291
+Runners on 1B and 2B and 3B,2,3-2,Breaking,Straight,256
+Runners on 1B and 2B and 3B,2,3-2,Fastball,Opposite,757
+Runners on 1B and 2B and 3B,2,3-2,Fastball,Straight,786
+Runners on 1B and 2B and 3B,2,3-2,Offspeed,Opposite,100
+Runners on 1B and 2B and 3B,2,3-2,Offspeed,Straight,44
+Runners on 1B and 3B,0,0-0,Breaking,Opposite,818
+Runners on 1B and 3B,0,0-0,Breaking,Straight,969
+Runners on 1B and 3B,0,0-0,Fastball,Opposite,1592
+Runners on 1B and 3B,0,0-0,Fastball,Straight,1518
+Runners on 1B and 3B,0,0-0,Offspeed,Opposite,446
+Runners on 1B and 3B,0,0-0,Offspeed,Straight,77
+Runners on 1B and 3B,0,0-1,Breaking,Opposite,288
+Runners on 1B and 3B,0,0-1,Breaking,Straight,483
+Runners on 1B and 3B,0,0-1,Fastball,Opposite,694
+Runners on 1B and 3B,0,0-1,Fastball,Straight,663
+Runners on 1B and 3B,0,0-1,Offspeed,Opposite,256
+Runners on 1B and 3B,0,0-1,Offspeed,Straight,53
+Runners on 1B and 3B,0,0-2,Breaking,Opposite,215
+Runners on 1B and 3B,0,0-2,Breaking,Straight,326
+Runners on 1B and 3B,0,0-2,Fastball,Opposite,340
+Runners on 1B and 3B,0,0-2,Fastball,Straight,281
+Runners on 1B and 3B,0,0-2,Offspeed,Opposite,84
+Runners on 1B and 3B,0,0-2,Offspeed,Straight,47
+Runners on 1B and 3B,0,1-0,Breaking,Opposite,230
+Runners on 1B and 3B,0,1-0,Breaking,Straight,303
+Runners on 1B and 3B,0,1-0,Fastball,Opposite,621
+Runners on 1B and 3B,0,1-0,Fastball,Straight,537
+Runners on 1B and 3B,0,1-0,Offspeed,Opposite,238
+Runners on 1B and 3B,0,1-0,Offspeed,Straight,41
+Runners on 1B and 3B,0,1-1,Breaking,Opposite,239
+Runners on 1B and 3B,0,1-1,Breaking,Straight,308
+Runners on 1B and 3B,0,1-1,Fastball,Opposite,513
+Runners on 1B and 3B,0,1-1,Fastball,Straight,479
+Runners on 1B and 3B,0,1-1,Offspeed,Opposite,202
+Runners on 1B and 3B,0,1-1,Offspeed,Straight,56
+Runners on 1B and 3B,0,1-2,Breaking,Opposite,318
+Runners on 1B and 3B,0,1-2,Breaking,Straight,367
+Runners on 1B and 3B,0,1-2,Fastball,Opposite,423
+Runners on 1B and 3B,0,1-2,Fastball,Straight,394
+Runners on 1B and 3B,0,1-2,Offspeed,Opposite,137
+Runners on 1B and 3B,0,1-2,Offspeed,Straight,62
+Runners on 1B and 3B,0,2-0,Breaking,Opposite,73
+Runners on 1B and 3B,0,2-0,Breaking,Straight,59
+Runners on 1B and 3B,0,2-0,Fastball,Opposite,239
+Runners on 1B and 3B,0,2-0,Fastball,Straight,193
+Runners on 1B and 3B,0,2-0,Offspeed,Opposite,57
+Runners on 1B and 3B,0,2-0,Offspeed,Straight,12
+Runners on 1B and 3B,0,2-1,Breaking,Opposite,122
+Runners on 1B and 3B,0,2-1,Breaking,Straight,122
+Runners on 1B and 3B,0,2-1,Fastball,Opposite,244
+Runners on 1B and 3B,0,2-1,Fastball,Straight,238
+Runners on 1B and 3B,0,2-1,Offspeed,Opposite,108
+Runners on 1B and 3B,0,2-1,Offspeed,Straight,16
+Runners on 1B and 3B,0,2-2,Breaking,Opposite,256
+Runners on 1B and 3B,0,2-2,Breaking,Straight,233
+Runners on 1B and 3B,0,2-2,Fastball,Opposite,361
+Runners on 1B and 3B,0,2-2,Fastball,Straight,336
+Runners on 1B and 3B,0,2-2,Offspeed,Opposite,118
+Runners on 1B and 3B,0,2-2,Offspeed,Straight,61
+Runners on 1B and 3B,0,3-0,Breaking,Opposite,4
+Runners on 1B and 3B,0,3-0,Breaking,Straight,5
+Runners on 1B and 3B,0,3-0,Fastball,Opposite,94
+Runners on 1B and 3B,0,3-0,Fastball,Straight,72
+Runners on 1B and 3B,0,3-0,Offspeed,Opposite,7
+Runners on 1B and 3B,0,3-0,Offspeed,Straight,1
+Runners on 1B and 3B,0,3-1,Breaking,Opposite,27
+Runners on 1B and 3B,0,3-1,Breaking,Straight,28
+Runners on 1B and 3B,0,3-1,Fastball,Opposite,130
+Runners on 1B and 3B,0,3-1,Fastball,Straight,112
+Runners on 1B and 3B,0,3-1,Offspeed,Opposite,24
+Runners on 1B and 3B,0,3-1,Offspeed,Straight,7
+Runners on 1B and 3B,0,3-2,Breaking,Opposite,126
+Runners on 1B and 3B,0,3-2,Breaking,Straight,100
+Runners on 1B and 3B,0,3-2,Fastball,Opposite,271
+Runners on 1B and 3B,0,3-2,Fastball,Straight,223
+Runners on 1B and 3B,0,3-2,Offspeed,Opposite,61
+Runners on 1B and 3B,0,3-2,Offspeed,Straight,19
+Runners on 1B and 3B,1,0-0,Breaking,Opposite,1725
+Runners on 1B and 3B,1,0-0,Breaking,Straight,2180
+Runners on 1B and 3B,1,0-0,Fastball,Opposite,3297
+Runners on 1B and 3B,1,0-0,Fastball,Straight,3312
+Runners on 1B and 3B,1,0-0,Offspeed,Opposite,1030
+Runners on 1B and 3B,1,0-0,Offspeed,Straight,181
+Runners on 1B and 3B,1,0-1,Breaking,Opposite,627
+Runners on 1B and 3B,1,0-1,Breaking,Straight,962
+Runners on 1B and 3B,1,0-1,Fastball,Opposite,1540
+Runners on 1B and 3B,1,0-1,Fastball,Straight,1531
+Runners on 1B and 3B,1,0-1,Offspeed,Opposite,567
+Runners on 1B and 3B,1,0-1,Offspeed,Straight,116
+Runners on 1B and 3B,1,0-2,Breaking,Opposite,471
+Runners on 1B and 3B,1,0-2,Breaking,Straight,643
+Runners on 1B and 3B,1,0-2,Fastball,Opposite,748
+Runners on 1B and 3B,1,0-2,Fastball,Straight,638
+Runners on 1B and 3B,1,0-2,Offspeed,Opposite,231
+Runners on 1B and 3B,1,0-2,Offspeed,Straight,84
+Runners on 1B and 3B,1,1-0,Breaking,Opposite,504
+Runners on 1B and 3B,1,1-0,Breaking,Straight,667
+Runners on 1B and 3B,1,1-0,Fastball,Opposite,1254
+Runners on 1B and 3B,1,1-0,Fastball,Straight,1206
+Runners on 1B and 3B,1,1-0,Offspeed,Opposite,482
+Runners on 1B and 3B,1,1-0,Offspeed,Straight,97
+Runners on 1B and 3B,1,1-1,Breaking,Opposite,516
+Runners on 1B and 3B,1,1-1,Breaking,Straight,676
+Runners on 1B and 3B,1,1-1,Fastball,Opposite,1077
+Runners on 1B and 3B,1,1-1,Fastball,Straight,1003
+Runners on 1B and 3B,1,1-1,Offspeed,Opposite,442
+Runners on 1B and 3B,1,1-1,Offspeed,Straight,116
+Runners on 1B and 3B,1,1-2,Breaking,Opposite,627
+Runners on 1B and 3B,1,1-2,Breaking,Straight,770
+Runners on 1B and 3B,1,1-2,Fastball,Opposite,923
+Runners on 1B and 3B,1,1-2,Fastball,Straight,786
+Runners on 1B and 3B,1,1-2,Offspeed,Opposite,312
+Runners on 1B and 3B,1,1-2,Offspeed,Straight,134
+Runners on 1B and 3B,1,2-0,Breaking,Opposite,157
+Runners on 1B and 3B,1,2-0,Breaking,Straight,162
+Runners on 1B and 3B,1,2-0,Fastball,Opposite,475
+Runners on 1B and 3B,1,2-0,Fastball,Straight,423
+Runners on 1B and 3B,1,2-0,Offspeed,Opposite,118
+Runners on 1B and 3B,1,2-0,Offspeed,Straight,31
+Runners on 1B and 3B,1,2-1,Breaking,Opposite,274
+Runners on 1B and 3B,1,2-1,Breaking,Straight,284
+Runners on 1B and 3B,1,2-1,Fastball,Opposite,570
+Runners on 1B and 3B,1,2-1,Fastball,Straight,501
+Runners on 1B and 3B,1,2-1,Offspeed,Opposite,180
+Runners on 1B and 3B,1,2-1,Offspeed,Straight,48
+Runners on 1B and 3B,1,2-2,Breaking,Opposite,485
+Runners on 1B and 3B,1,2-2,Breaking,Straight,481
+Runners on 1B and 3B,1,2-2,Fastball,Opposite,746
+Runners on 1B and 3B,1,2-2,Fastball,Straight,644
+Runners on 1B and 3B,1,2-2,Offspeed,Opposite,257
+Runners on 1B and 3B,1,2-2,Offspeed,Straight,76
+Runners on 1B and 3B,1,3-0,Breaking,Opposite,22
+Runners on 1B and 3B,1,3-0,Breaking,Straight,11
+Runners on 1B and 3B,1,3-0,Fastball,Opposite,203
+Runners on 1B and 3B,1,3-0,Fastball,Straight,185
+Runners on 1B and 3B,1,3-0,Offspeed,Opposite,12
+Runners on 1B and 3B,1,3-0,Offspeed,Straight,5
+Runners on 1B and 3B,1,3-1,Breaking,Opposite,87
+Runners on 1B and 3B,1,3-1,Breaking,Straight,74
+Runners on 1B and 3B,1,3-1,Fastball,Opposite,251
+Runners on 1B and 3B,1,3-1,Fastball,Straight,254
+Runners on 1B and 3B,1,3-1,Offspeed,Opposite,48
+Runners on 1B and 3B,1,3-1,Offspeed,Straight,11
+Runners on 1B and 3B,1,3-2,Breaking,Opposite,237
+Runners on 1B and 3B,1,3-2,Breaking,Straight,213
+Runners on 1B and 3B,1,3-2,Fastball,Opposite,461
+Runners on 1B and 3B,1,3-2,Fastball,Straight,413
+Runners on 1B and 3B,1,3-2,Offspeed,Opposite,136
+Runners on 1B and 3B,1,3-2,Offspeed,Straight,40
+Runners on 1B and 3B,2,0-0,Breaking,Opposite,2567
+Runners on 1B and 3B,2,0-0,Breaking,Straight,3201
+Runners on 1B and 3B,2,0-0,Fastball,Opposite,4684
+Runners on 1B and 3B,2,0-0,Fastball,Straight,4611
+Runners on 1B and 3B,2,0-0,Offspeed,Opposite,1189
+Runners on 1B and 3B,2,0-0,Offspeed,Straight,232
+Runners on 1B and 3B,2,0-1,Breaking,Opposite,921
+Runners on 1B and 3B,2,0-1,Breaking,Straight,1475
+Runners on 1B and 3B,2,0-1,Fastball,Opposite,2209
+Runners on 1B and 3B,2,0-1,Fastball,Straight,2112
+Runners on 1B and 3B,2,0-1,Offspeed,Opposite,741
+Runners on 1B and 3B,2,0-1,Offspeed,Straight,172
+Runners on 1B and 3B,2,0-2,Breaking,Opposite,637
+Runners on 1B and 3B,2,0-2,Breaking,Straight,919
+Runners on 1B and 3B,2,0-2,Fastball,Opposite,1020
+Runners on 1B and 3B,2,0-2,Fastball,Straight,862
+Runners on 1B and 3B,2,0-2,Offspeed,Opposite,295
+Runners on 1B and 3B,2,0-2,Offspeed,Straight,123
+Runners on 1B and 3B,2,1-0,Breaking,Opposite,804
+Runners on 1B and 3B,2,1-0,Breaking,Straight,1024
+Runners on 1B and 3B,2,1-0,Fastball,Opposite,1836
+Runners on 1B and 3B,2,1-0,Fastball,Straight,1742
+Runners on 1B and 3B,2,1-0,Offspeed,Opposite,630
+Runners on 1B and 3B,2,1-0,Offspeed,Straight,132
+Runners on 1B and 3B,2,1-1,Breaking,Opposite,733
+Runners on 1B and 3B,2,1-1,Breaking,Straight,990
+Runners on 1B and 3B,2,1-1,Fastball,Opposite,1662
+Runners on 1B and 3B,2,1-1,Fastball,Straight,1540
+Runners on 1B and 3B,2,1-1,Offspeed,Opposite,595
+Runners on 1B and 3B,2,1-1,Offspeed,Straight,162
+Runners on 1B and 3B,2,1-2,Breaking,Opposite,816
+Runners on 1B and 3B,2,1-2,Breaking,Straight,1037
+Runners on 1B and 3B,2,1-2,Fastball,Opposite,1258
+Runners on 1B and 3B,2,1-2,Fastball,Straight,1117
+Runners on 1B and 3B,2,1-2,Offspeed,Opposite,396
+Runners on 1B and 3B,2,1-2,Offspeed,Straight,165
+Runners on 1B and 3B,2,2-0,Breaking,Opposite,280
+Runners on 1B and 3B,2,2-0,Breaking,Straight,260
+Runners on 1B and 3B,2,2-0,Fastball,Opposite,666
+Runners on 1B and 3B,2,2-0,Fastball,Straight,572
+Runners on 1B and 3B,2,2-0,Offspeed,Opposite,193
+Runners on 1B and 3B,2,2-0,Offspeed,Straight,45
+Runners on 1B and 3B,2,2-1,Breaking,Opposite,394
+Runners on 1B and 3B,2,2-1,Breaking,Straight,457
+Runners on 1B and 3B,2,2-1,Fastball,Opposite,928
+Runners on 1B and 3B,2,2-1,Fastball,Straight,773
+Runners on 1B and 3B,2,2-1,Offspeed,Opposite,293
+Runners on 1B and 3B,2,2-1,Offspeed,Straight,83
+Runners on 1B and 3B,2,2-2,Breaking,Opposite,675
+Runners on 1B and 3B,2,2-2,Breaking,Straight,737
+Runners on 1B and 3B,2,2-2,Fastball,Opposite,1002
+Runners on 1B and 3B,2,2-2,Fastball,Straight,862
+Runners on 1B and 3B,2,2-2,Offspeed,Opposite,328
+Runners on 1B and 3B,2,2-2,Offspeed,Straight,138
+Runners on 1B and 3B,2,3-0,Breaking,Opposite,28
+Runners on 1B and 3B,2,3-0,Breaking,Straight,30
+Runners on 1B and 3B,2,3-0,Fastball,Opposite,314
+Runners on 1B and 3B,2,3-0,Fastball,Straight,253
+Runners on 1B and 3B,2,3-0,Offspeed,Opposite,21
+Runners on 1B and 3B,2,3-0,Offspeed,Straight,5
+Runners on 1B and 3B,2,3-1,Breaking,Opposite,122
+Runners on 1B and 3B,2,3-1,Breaking,Straight,125
+Runners on 1B and 3B,2,3-1,Fastball,Opposite,464
+Runners on 1B and 3B,2,3-1,Fastball,Straight,440
+Runners on 1B and 3B,2,3-1,Offspeed,Opposite,102
+Runners on 1B and 3B,2,3-1,Offspeed,Straight,18
+Runners on 1B and 3B,2,3-2,Breaking,Opposite,352
+Runners on 1B and 3B,2,3-2,Breaking,Straight,396
+Runners on 1B and 3B,2,3-2,Fastball,Opposite,658
+Runners on 1B and 3B,2,3-2,Fastball,Straight,627
+Runners on 1B and 3B,2,3-2,Offspeed,Opposite,172
+Runners on 1B and 3B,2,3-2,Offspeed,Straight,58
+Runners on 2B,0,0-0,Breaking,Opposite,2735
+Runners on 2B,0,0-0,Breaking,Straight,3045
+Runners on 2B,0,0-0,Fastball,Opposite,5465
+Runners on 2B,0,0-0,Fastball,Straight,4965
+Runners on 2B,0,0-0,Offspeed,Opposite,1123
+Runners on 2B,0,0-0,Offspeed,Straight,194
+Runners on 2B,0,0-1,Breaking,Opposite,1156
+Runners on 2B,0,0-1,Breaking,Straight,1663
+Runners on 2B,0,0-1,Fastball,Opposite,2401
+Runners on 2B,0,0-1,Fastball,Straight,2128
+Runners on 2B,0,0-1,Offspeed,Opposite,896
+Runners on 2B,0,0-1,Offspeed,Straight,206
+Runners on 2B,0,0-2,Breaking,Opposite,801
+Runners on 2B,0,0-2,Breaking,Straight,1062
+Runners on 2B,0,0-2,Fastball,Opposite,1261
+Runners on 2B,0,0-2,Fastball,Straight,937
+Runners on 2B,0,0-2,Offspeed,Opposite,365
+Runners on 2B,0,0-2,Offspeed,Straight,144
+Runners on 2B,0,1-0,Breaking,Opposite,877
+Runners on 2B,0,1-0,Breaking,Straight,1154
+Runners on 2B,0,1-0,Fastball,Opposite,2308
+Runners on 2B,0,1-0,Fastball,Straight,1920
+Runners on 2B,0,1-0,Offspeed,Opposite,718
+Runners on 2B,0,1-0,Offspeed,Straight,105
+Runners on 2B,0,1-1,Breaking,Opposite,1002
+Runners on 2B,0,1-1,Breaking,Straight,1267
+Runners on 2B,0,1-1,Fastball,Opposite,1950
+Runners on 2B,0,1-1,Fastball,Straight,1751
+Runners on 2B,0,1-1,Offspeed,Opposite,815
+Runners on 2B,0,1-1,Offspeed,Straight,171
+Runners on 2B,0,1-2,Breaking,Opposite,1309
+Runners on 2B,0,1-2,Breaking,Straight,1480
+Runners on 2B,0,1-2,Fastball,Opposite,1851
+Runners on 2B,0,1-2,Fastball,Straight,1411
+Runners on 2B,0,1-2,Offspeed,Opposite,629
+Runners on 2B,0,1-2,Offspeed,Straight,255
+Runners on 2B,0,2-0,Breaking,Opposite,337
+Runners on 2B,0,2-0,Breaking,Straight,322
+Runners on 2B,0,2-0,Fastball,Opposite,978
+Runners on 2B,0,2-0,Fastball,Straight,796
+Runners on 2B,0,2-0,Offspeed,Opposite,237
+Runners on 2B,0,2-0,Offspeed,Straight,59
+Runners on 2B,0,2-1,Breaking,Opposite,613
+Runners on 2B,0,2-1,Breaking,Straight,634
+Runners on 2B,0,2-1,Fastball,Opposite,1209
+Runners on 2B,0,2-1,Fastball,Straight,1068
+Runners on 2B,0,2-1,Offspeed,Opposite,375
+Runners on 2B,0,2-1,Offspeed,Straight,98
+Runners on 2B,0,2-2,Breaking,Opposite,1136
+Runners on 2B,0,2-2,Breaking,Straight,1195
+Runners on 2B,0,2-2,Fastball,Opposite,1758
+Runners on 2B,0,2-2,Fastball,Straight,1465
+Runners on 2B,0,2-2,Offspeed,Opposite,578
+Runners on 2B,0,2-2,Offspeed,Straight,225
+Runners on 2B,0,3-0,Breaking,Opposite,17
+Runners on 2B,0,3-0,Breaking,Straight,24
+Runners on 2B,0,3-0,Fastball,Opposite,519
+Runners on 2B,0,3-0,Fastball,Straight,371
+Runners on 2B,0,3-0,Offspeed,Opposite,23
+Runners on 2B,0,3-0,Offspeed,Straight,2
+Runners on 2B,0,3-1,Breaking,Opposite,209
+Runners on 2B,0,3-1,Breaking,Straight,215
+Runners on 2B,0,3-1,Fastball,Opposite,745
+Runners on 2B,0,3-1,Fastball,Straight,547
+Runners on 2B,0,3-1,Offspeed,Opposite,142
+Runners on 2B,0,3-1,Offspeed,Straight,25
+Runners on 2B,0,3-2,Breaking,Opposite,670
+Runners on 2B,0,3-2,Breaking,Straight,631
+Runners on 2B,0,3-2,Fastball,Opposite,1319
+Runners on 2B,0,3-2,Fastball,Straight,1185
+Runners on 2B,0,3-2,Offspeed,Opposite,329
+Runners on 2B,0,3-2,Offspeed,Straight,162
+Runners on 2B,1,0-0,Breaking,Opposite,4544
+Runners on 2B,1,0-0,Breaking,Straight,4789
+Runners on 2B,1,0-0,Fastball,Opposite,7143
+Runners on 2B,1,0-0,Fastball,Straight,6749
+Runners on 2B,1,0-0,Offspeed,Opposite,1996
+Runners on 2B,1,0-0,Offspeed,Straight,347
+Runners on 2B,1,0-1,Breaking,Opposite,1685
+Runners on 2B,1,0-1,Breaking,Straight,2434
+Runners on 2B,1,0-1,Fastball,Opposite,3602
+Runners on 2B,1,0-1,Fastball,Straight,3276
+Runners on 2B,1,0-1,Offspeed,Opposite,1347
+Runners on 2B,1,0-1,Offspeed,Straight,315
+Runners on 2B,1,0-2,Breaking,Opposite,1184
+Runners on 2B,1,0-2,Breaking,Straight,1650
+Runners on 2B,1,0-2,Fastball,Opposite,1766
+Runners on 2B,1,0-2,Fastball,Straight,1491
+Runners on 2B,1,0-2,Offspeed,Opposite,565
+Runners on 2B,1,0-2,Offspeed,Straight,252
+Runners on 2B,1,1-0,Breaking,Opposite,1485
+Runners on 2B,1,1-0,Breaking,Straight,1725
+Runners on 2B,1,1-0,Fastball,Opposite,3173
+Runners on 2B,1,1-0,Fastball,Straight,2915
+Runners on 2B,1,1-0,Offspeed,Opposite,1363
+Runners on 2B,1,1-0,Offspeed,Straight,208
+Runners on 2B,1,1-1,Breaking,Opposite,1531
+Runners on 2B,1,1-1,Breaking,Straight,1943
+Runners on 2B,1,1-1,Fastball,Opposite,3119
+Runners on 2B,1,1-1,Fastball,Straight,2759
+Runners on 2B,1,1-1,Offspeed,Opposite,1275
+Runners on 2B,1,1-1,Offspeed,Straight,299
+Runners on 2B,1,1-2,Breaking,Opposite,1895
+Runners on 2B,1,1-2,Breaking,Straight,2290
+Runners on 2B,1,1-2,Fastball,Opposite,2628
+Runners on 2B,1,1-2,Fastball,Straight,2293
+Runners on 2B,1,1-2,Offspeed,Opposite,963
+Runners on 2B,1,1-2,Offspeed,Straight,383
+Runners on 2B,1,2-0,Breaking,Opposite,576
+Runners on 2B,1,2-0,Breaking,Straight,565
+Runners on 2B,1,2-0,Fastball,Opposite,1305
+Runners on 2B,1,2-0,Fastball,Straight,1143
+Runners on 2B,1,2-0,Offspeed,Opposite,473
+Runners on 2B,1,2-0,Offspeed,Straight,83
+Runners on 2B,1,2-1,Breaking,Opposite,951
+Runners on 2B,1,2-1,Breaking,Straight,1018
+Runners on 2B,1,2-1,Fastball,Opposite,1814
+Runners on 2B,1,2-1,Fastball,Straight,1616
+Runners on 2B,1,2-1,Offspeed,Opposite,734
+Runners on 2B,1,2-1,Offspeed,Straight,177
+Runners on 2B,1,2-2,Breaking,Opposite,1739
+Runners on 2B,1,2-2,Breaking,Straight,1833
+Runners on 2B,1,2-2,Fastball,Opposite,2615
+Runners on 2B,1,2-2,Fastball,Straight,2150
+Runners on 2B,1,2-2,Offspeed,Opposite,926
+Runners on 2B,1,2-2,Offspeed,Straight,368
+Runners on 2B,1,3-0,Breaking,Opposite,54
+Runners on 2B,1,3-0,Breaking,Straight,55
+Runners on 2B,1,3-0,Fastball,Opposite,764
+Runners on 2B,1,3-0,Fastball,Straight,543
+Runners on 2B,1,3-0,Offspeed,Opposite,40
+Runners on 2B,1,3-0,Offspeed,Straight,8
+Runners on 2B,1,3-1,Breaking,Opposite,368
+Runners on 2B,1,3-1,Breaking,Straight,366
+Runners on 2B,1,3-1,Fastball,Opposite,1043
+Runners on 2B,1,3-1,Fastball,Straight,901
+Runners on 2B,1,3-1,Offspeed,Opposite,267
+Runners on 2B,1,3-1,Offspeed,Straight,71
+Runners on 2B,1,3-2,Breaking,Opposite,1188
+Runners on 2B,1,3-2,Breaking,Straight,991
+Runners on 2B,1,3-2,Fastball,Opposite,2015
+Runners on 2B,1,3-2,Fastball,Straight,1650
+Runners on 2B,1,3-2,Offspeed,Opposite,564
+Runners on 2B,1,3-2,Offspeed,Straight,223
+Runners on 2B,2,0-0,Breaking,Opposite,5729
+Runners on 2B,2,0-0,Breaking,Straight,6386
+Runners on 2B,2,0-0,Fastball,Opposite,8649
+Runners on 2B,2,0-0,Fastball,Straight,8098
+Runners on 2B,2,0-0,Offspeed,Opposite,2694
+Runners on 2B,2,0-0,Offspeed,Straight,446
+Runners on 2B,2,0-1,Breaking,Opposite,2179
+Runners on 2B,2,0-1,Breaking,Straight,3286
+Runners on 2B,2,0-1,Fastball,Opposite,4502
+Runners on 2B,2,0-1,Fastball,Straight,4039
+Runners on 2B,2,0-1,Offspeed,Opposite,1744
+Runners on 2B,2,0-1,Offspeed,Straight,368
+Runners on 2B,2,0-2,Breaking,Opposite,1585
+Runners on 2B,2,0-2,Breaking,Straight,2134
+Runners on 2B,2,0-2,Fastball,Opposite,2275
+Runners on 2B,2,0-2,Fastball,Straight,1787
+Runners on 2B,2,0-2,Offspeed,Opposite,751
+Runners on 2B,2,0-2,Offspeed,Straight,232
+Runners on 2B,2,1-0,Breaking,Opposite,2025
+Runners on 2B,2,1-0,Breaking,Straight,2393
+Runners on 2B,2,1-0,Fastball,Opposite,3926
+Runners on 2B,2,1-0,Fastball,Straight,3648
+Runners on 2B,2,1-0,Offspeed,Opposite,1655
+Runners on 2B,2,1-0,Offspeed,Straight,322
+Runners on 2B,2,1-1,Breaking,Opposite,2090
+Runners on 2B,2,1-1,Breaking,Straight,2586
+Runners on 2B,2,1-1,Fastball,Opposite,3847
+Runners on 2B,2,1-1,Fastball,Straight,3578
+Runners on 2B,2,1-1,Offspeed,Opposite,1567
+Runners on 2B,2,1-1,Offspeed,Straight,411
+Runners on 2B,2,1-2,Breaking,Opposite,2585
+Runners on 2B,2,1-2,Breaking,Straight,3168
+Runners on 2B,2,1-2,Fastball,Opposite,3513
+Runners on 2B,2,1-2,Fastball,Straight,3027
+Runners on 2B,2,1-2,Offspeed,Opposite,1242
+Runners on 2B,2,1-2,Offspeed,Straight,487
+Runners on 2B,2,2-0,Breaking,Opposite,771
+Runners on 2B,2,2-0,Breaking,Straight,764
+Runners on 2B,2,2-0,Fastball,Opposite,1696
+Runners on 2B,2,2-0,Fastball,Straight,1466
+Runners on 2B,2,2-0,Offspeed,Opposite,589
+Runners on 2B,2,2-0,Offspeed,Straight,131
+Runners on 2B,2,2-1,Breaking,Opposite,1232
+Runners on 2B,2,2-1,Breaking,Straight,1297
+Runners on 2B,2,2-1,Fastball,Opposite,2474
+Runners on 2B,2,2-1,Fastball,Straight,2075
+Runners on 2B,2,2-1,Offspeed,Opposite,867
+Runners on 2B,2,2-1,Offspeed,Straight,249
+Runners on 2B,2,2-2,Breaking,Opposite,2461
+Runners on 2B,2,2-2,Breaking,Straight,2553
+Runners on 2B,2,2-2,Fastball,Opposite,3462
+Runners on 2B,2,2-2,Fastball,Straight,3143
+Runners on 2B,2,2-2,Offspeed,Opposite,1228
+Runners on 2B,2,2-2,Offspeed,Straight,514
+Runners on 2B,2,3-0,Breaking,Opposite,78
+Runners on 2B,2,3-0,Breaking,Straight,86
+Runners on 2B,2,3-0,Fastball,Opposite,963
+Runners on 2B,2,3-0,Fastball,Straight,718
+Runners on 2B,2,3-0,Offspeed,Opposite,56
+Runners on 2B,2,3-0,Offspeed,Straight,11
+Runners on 2B,2,3-1,Breaking,Opposite,531
+Runners on 2B,2,3-1,Breaking,Straight,454
+Runners on 2B,2,3-1,Fastball,Opposite,1374
+Runners on 2B,2,3-1,Fastball,Straight,1116
+Runners on 2B,2,3-1,Offspeed,Opposite,316
+Runners on 2B,2,3-1,Offspeed,Straight,80
+Runners on 2B,2,3-2,Breaking,Opposite,1575
+Runners on 2B,2,3-2,Breaking,Straight,1449
+Runners on 2B,2,3-2,Fastball,Opposite,2724
+Runners on 2B,2,3-2,Fastball,Straight,2344
+Runners on 2B,2,3-2,Offspeed,Opposite,746
+Runners on 2B,2,3-2,Offspeed,Straight,264
+Runners on 2B and 3B,0,0-0,Breaking,Opposite,532
+Runners on 2B and 3B,0,0-0,Breaking,Straight,605
+Runners on 2B and 3B,0,0-0,Fastball,Opposite,799
+Runners on 2B and 3B,0,0-0,Fastball,Straight,827
+Runners on 2B and 3B,0,0-0,Offspeed,Opposite,247
+Runners on 2B and 3B,0,0-0,Offspeed,Straight,40
+Runners on 2B and 3B,0,0-1,Breaking,Opposite,195
+Runners on 2B and 3B,0,0-1,Breaking,Straight,309
+Runners on 2B and 3B,0,0-1,Fastball,Opposite,412
+Runners on 2B and 3B,0,0-1,Fastball,Straight,402
+Runners on 2B and 3B,0,0-1,Offspeed,Opposite,151
+Runners on 2B and 3B,0,0-1,Offspeed,Straight,33
+Runners on 2B and 3B,0,0-2,Breaking,Opposite,149
+Runners on 2B and 3B,0,0-2,Breaking,Straight,220
+Runners on 2B and 3B,0,0-2,Fastball,Opposite,229
+Runners on 2B and 3B,0,0-2,Fastball,Straight,155
+Runners on 2B and 3B,0,0-2,Offspeed,Opposite,69
+Runners on 2B and 3B,0,0-2,Offspeed,Straight,22
+Runners on 2B and 3B,0,1-0,Breaking,Opposite,182
+Runners on 2B and 3B,0,1-0,Breaking,Straight,249
+Runners on 2B and 3B,0,1-0,Fastball,Opposite,388
+Runners on 2B and 3B,0,1-0,Fastball,Straight,350
+Runners on 2B and 3B,0,1-0,Offspeed,Opposite,129
+Runners on 2B and 3B,0,1-0,Offspeed,Straight,29
+Runners on 2B and 3B,0,1-1,Breaking,Opposite,179
+Runners on 2B and 3B,0,1-1,Breaking,Straight,269
+Runners on 2B and 3B,0,1-1,Fastball,Opposite,349
+Runners on 2B and 3B,0,1-1,Fastball,Straight,311
+Runners on 2B and 3B,0,1-1,Offspeed,Opposite,143
+Runners on 2B and 3B,0,1-1,Offspeed,Straight,42
+Runners on 2B and 3B,0,1-2,Breaking,Opposite,207
+Runners on 2B and 3B,0,1-2,Breaking,Straight,262
+Runners on 2B and 3B,0,1-2,Fastball,Opposite,342
+Runners on 2B and 3B,0,1-2,Fastball,Straight,303
+Runners on 2B and 3B,0,1-2,Offspeed,Opposite,107
+Runners on 2B and 3B,0,1-2,Offspeed,Straight,37
+Runners on 2B and 3B,0,2-0,Breaking,Opposite,75
+Runners on 2B and 3B,0,2-0,Breaking,Straight,86
+Runners on 2B and 3B,0,2-0,Fastball,Opposite,170
+Runners on 2B and 3B,0,2-0,Fastball,Straight,123
+Runners on 2B and 3B,0,2-0,Offspeed,Opposite,40
+Runners on 2B and 3B,0,2-0,Offspeed,Straight,11
+Runners on 2B and 3B,0,2-1,Breaking,Opposite,130
+Runners on 2B and 3B,0,2-1,Breaking,Straight,101
+Runners on 2B and 3B,0,2-1,Fastball,Opposite,207
+Runners on 2B and 3B,0,2-1,Fastball,Straight,186
+Runners on 2B and 3B,0,2-1,Offspeed,Opposite,72
+Runners on 2B and 3B,0,2-1,Offspeed,Straight,25
+Runners on 2B and 3B,0,2-2,Breaking,Opposite,221
+Runners on 2B and 3B,0,2-2,Breaking,Straight,220
+Runners on 2B and 3B,0,2-2,Fastball,Opposite,333
+Runners on 2B and 3B,0,2-2,Fastball,Straight,229
+Runners on 2B and 3B,0,2-2,Offspeed,Opposite,79
+Runners on 2B and 3B,0,2-2,Offspeed,Straight,40
+Runners on 2B and 3B,0,3-0,Breaking,Opposite,6
+Runners on 2B and 3B,0,3-0,Breaking,Straight,9
+Runners on 2B and 3B,0,3-0,Fastball,Opposite,101
+Runners on 2B and 3B,0,3-0,Fastball,Straight,74
+Runners on 2B and 3B,0,3-0,Offspeed,Opposite,3
+Runners on 2B and 3B,0,3-0,Offspeed,Straight,2
+Runners on 2B and 3B,0,3-1,Breaking,Opposite,50
+Runners on 2B and 3B,0,3-1,Breaking,Straight,41
+Runners on 2B and 3B,0,3-1,Fastball,Opposite,122
+Runners on 2B and 3B,0,3-1,Fastball,Straight,97
+Runners on 2B and 3B,0,3-1,Offspeed,Opposite,24
+Runners on 2B and 3B,0,3-1,Offspeed,Straight,6
+Runners on 2B and 3B,0,3-2,Breaking,Opposite,143
+Runners on 2B and 3B,0,3-2,Breaking,Straight,120
+Runners on 2B and 3B,0,3-2,Fastball,Opposite,215
+Runners on 2B and 3B,0,3-2,Fastball,Straight,202
+Runners on 2B and 3B,0,3-2,Offspeed,Opposite,56
+Runners on 2B and 3B,0,3-2,Offspeed,Straight,28
+Runners on 2B and 3B,1,0-0,Breaking,Opposite,1279
+Runners on 2B and 3B,1,0-0,Breaking,Straight,1427
+Runners on 2B and 3B,1,0-0,Fastball,Opposite,1811
+Runners on 2B and 3B,1,0-0,Fastball,Straight,1970
+Runners on 2B and 3B,1,0-0,Offspeed,Opposite,574
+Runners on 2B and 3B,1,0-0,Offspeed,Straight,106
+Runners on 2B and 3B,1,0-1,Breaking,Opposite,459
+Runners on 2B and 3B,1,0-1,Breaking,Straight,696
+Runners on 2B and 3B,1,0-1,Fastball,Opposite,956
+Runners on 2B and 3B,1,0-1,Fastball,Straight,955
+Runners on 2B and 3B,1,0-1,Offspeed,Opposite,306
+Runners on 2B and 3B,1,0-1,Offspeed,Straight,84
+Runners on 2B and 3B,1,0-2,Breaking,Opposite,339
+Runners on 2B and 3B,1,0-2,Breaking,Straight,458
+Runners on 2B and 3B,1,0-2,Fastball,Opposite,486
+Runners on 2B and 3B,1,0-2,Fastball,Straight,485
+Runners on 2B and 3B,1,0-2,Offspeed,Opposite,122
+Runners on 2B and 3B,1,0-2,Offspeed,Straight,60
+Runners on 2B and 3B,1,1-0,Breaking,Opposite,469
+Runners on 2B and 3B,1,1-0,Breaking,Straight,578
+Runners on 2B and 3B,1,1-0,Fastball,Opposite,823
+Runners on 2B and 3B,1,1-0,Fastball,Straight,821
+Runners on 2B and 3B,1,1-0,Offspeed,Opposite,358
+Runners on 2B and 3B,1,1-0,Offspeed,Straight,70
+Runners on 2B and 3B,1,1-1,Breaking,Opposite,423
+Runners on 2B and 3B,1,1-1,Breaking,Straight,539
+Runners on 2B and 3B,1,1-1,Fastball,Opposite,826
+Runners on 2B and 3B,1,1-1,Fastball,Straight,756
+Runners on 2B and 3B,1,1-1,Offspeed,Opposite,300
+Runners on 2B and 3B,1,1-1,Offspeed,Straight,77
+Runners on 2B and 3B,1,1-2,Breaking,Opposite,523
+Runners on 2B and 3B,1,1-2,Breaking,Straight,713
+Runners on 2B and 3B,1,1-2,Fastball,Opposite,791
+Runners on 2B and 3B,1,1-2,Fastball,Straight,674
+Runners on 2B and 3B,1,1-2,Offspeed,Opposite,235
+Runners on 2B and 3B,1,1-2,Offspeed,Straight,99
+Runners on 2B and 3B,1,2-0,Breaking,Opposite,181
+Runners on 2B and 3B,1,2-0,Breaking,Straight,192
+Runners on 2B and 3B,1,2-0,Fastball,Opposite,337
+Runners on 2B and 3B,1,2-0,Fastball,Straight,321
+Runners on 2B and 3B,1,2-0,Offspeed,Opposite,139
+Runners on 2B and 3B,1,2-0,Offspeed,Straight,32
+Runners on 2B and 3B,1,2-1,Breaking,Opposite,269
+Runners on 2B and 3B,1,2-1,Breaking,Straight,280
+Runners on 2B and 3B,1,2-1,Fastball,Opposite,479
+Runners on 2B and 3B,1,2-1,Fastball,Straight,460
+Runners on 2B and 3B,1,2-1,Offspeed,Opposite,155
+Runners on 2B and 3B,1,2-1,Offspeed,Straight,45
+Runners on 2B and 3B,1,2-2,Breaking,Opposite,510
+Runners on 2B and 3B,1,2-2,Breaking,Straight,557
+Runners on 2B and 3B,1,2-2,Fastball,Opposite,725
+Runners on 2B and 3B,1,2-2,Fastball,Straight,663
+Runners on 2B and 3B,1,2-2,Offspeed,Opposite,222
+Runners on 2B and 3B,1,2-2,Offspeed,Straight,89
+Runners on 2B and 3B,1,3-0,Breaking,Opposite,18
+Runners on 2B and 3B,1,3-0,Breaking,Straight,27
+Runners on 2B and 3B,1,3-0,Fastball,Opposite,208
+Runners on 2B and 3B,1,3-0,Fastball,Straight,163
+Runners on 2B and 3B,1,3-0,Offspeed,Opposite,20
+Runners on 2B and 3B,1,3-0,Offspeed,Straight,3
+Runners on 2B and 3B,1,3-1,Breaking,Opposite,98
+Runners on 2B and 3B,1,3-1,Breaking,Straight,103
+Runners on 2B and 3B,1,3-1,Fastball,Opposite,260
+Runners on 2B and 3B,1,3-1,Fastball,Straight,236
+Runners on 2B and 3B,1,3-1,Offspeed,Opposite,77
+Runners on 2B and 3B,1,3-1,Offspeed,Straight,13
+Runners on 2B and 3B,1,3-2,Breaking,Opposite,340
+Runners on 2B and 3B,1,3-2,Breaking,Straight,288
+Runners on 2B and 3B,1,3-2,Fastball,Opposite,507
+Runners on 2B and 3B,1,3-2,Fastball,Straight,444
+Runners on 2B and 3B,1,3-2,Offspeed,Opposite,134
+Runners on 2B and 3B,1,3-2,Offspeed,Straight,68
+Runners on 2B and 3B,2,0-0,Breaking,Opposite,1287
+Runners on 2B and 3B,2,0-0,Breaking,Straight,1573
+Runners on 2B and 3B,2,0-0,Fastball,Opposite,2067
+Runners on 2B and 3B,2,0-0,Fastball,Straight,2016
+Runners on 2B and 3B,2,0-0,Offspeed,Opposite,646
+Runners on 2B and 3B,2,0-0,Offspeed,Straight,119
+Runners on 2B and 3B,2,0-1,Breaking,Opposite,509
+Runners on 2B and 3B,2,0-1,Breaking,Straight,776
+Runners on 2B and 3B,2,0-1,Fastball,Opposite,1133
+Runners on 2B and 3B,2,0-1,Fastball,Straight,1057
+Runners on 2B and 3B,2,0-1,Offspeed,Opposite,355
+Runners on 2B and 3B,2,0-1,Offspeed,Straight,79
+Runners on 2B and 3B,2,0-2,Breaking,Opposite,382
+Runners on 2B and 3B,2,0-2,Breaking,Straight,501
+Runners on 2B and 3B,2,0-2,Fastball,Opposite,619
+Runners on 2B and 3B,2,0-2,Fastball,Straight,534
+Runners on 2B and 3B,2,0-2,Offspeed,Opposite,174
+Runners on 2B and 3B,2,0-2,Offspeed,Straight,53
+Runners on 2B and 3B,2,1-0,Breaking,Opposite,531
+Runners on 2B and 3B,2,1-0,Breaking,Straight,664
+Runners on 2B and 3B,2,1-0,Fastball,Opposite,1030
+Runners on 2B and 3B,2,1-0,Fastball,Straight,1022
+Runners on 2B and 3B,2,1-0,Offspeed,Opposite,384
+Runners on 2B and 3B,2,1-0,Offspeed,Straight,88
+Runners on 2B and 3B,2,1-1,Breaking,Opposite,529
+Runners on 2B and 3B,2,1-1,Breaking,Straight,707
+Runners on 2B and 3B,2,1-1,Fastball,Opposite,1049
+Runners on 2B and 3B,2,1-1,Fastball,Straight,1015
+Runners on 2B and 3B,2,1-1,Offspeed,Opposite,380
+Runners on 2B and 3B,2,1-1,Offspeed,Straight,104
+Runners on 2B and 3B,2,1-2,Breaking,Opposite,718
+Runners on 2B and 3B,2,1-2,Breaking,Straight,919
+Runners on 2B and 3B,2,1-2,Fastball,Opposite,1024
+Runners on 2B and 3B,2,1-2,Fastball,Straight,901
+Runners on 2B and 3B,2,1-2,Offspeed,Opposite,317
+Runners on 2B and 3B,2,1-2,Offspeed,Straight,122
+Runners on 2B and 3B,2,2-0,Breaking,Opposite,179
+Runners on 2B and 3B,2,2-0,Breaking,Straight,248
+Runners on 2B and 3B,2,2-0,Fastball,Opposite,438
+Runners on 2B and 3B,2,2-0,Fastball,Straight,442
+Runners on 2B and 3B,2,2-0,Offspeed,Opposite,149
+Runners on 2B and 3B,2,2-0,Offspeed,Straight,40
+Runners on 2B and 3B,2,2-1,Breaking,Opposite,348
+Runners on 2B and 3B,2,2-1,Breaking,Straight,397
+Runners on 2B and 3B,2,2-1,Fastball,Opposite,633
+Runners on 2B and 3B,2,2-1,Fastball,Straight,638
+Runners on 2B and 3B,2,2-1,Offspeed,Opposite,221
+Runners on 2B and 3B,2,2-1,Offspeed,Straight,69
+Runners on 2B and 3B,2,2-2,Breaking,Opposite,669
+Runners on 2B and 3B,2,2-2,Breaking,Straight,772
+Runners on 2B and 3B,2,2-2,Fastball,Opposite,1036
+Runners on 2B and 3B,2,2-2,Fastball,Straight,1045
+Runners on 2B and 3B,2,2-2,Offspeed,Opposite,331
+Runners on 2B and 3B,2,2-2,Offspeed,Straight,132
+Runners on 2B and 3B,2,3-0,Breaking,Opposite,22
+Runners on 2B and 3B,2,3-0,Breaking,Straight,30
+Runners on 2B and 3B,2,3-0,Fastball,Opposite,236
+Runners on 2B and 3B,2,3-0,Fastball,Straight,250
+Runners on 2B and 3B,2,3-0,Offspeed,Opposite,16
+Runners on 2B and 3B,2,3-0,Offspeed,Straight,6
+Runners on 2B and 3B,2,3-1,Breaking,Opposite,122
+Runners on 2B and 3B,2,3-1,Breaking,Straight,164
+Runners on 2B and 3B,2,3-1,Fastball,Opposite,345
+Runners on 2B and 3B,2,3-1,Fastball,Straight,329
+Runners on 2B and 3B,2,3-1,Offspeed,Opposite,92
+Runners on 2B and 3B,2,3-1,Offspeed,Straight,30
+Runners on 2B and 3B,2,3-2,Breaking,Opposite,440
+Runners on 2B and 3B,2,3-2,Breaking,Straight,482
+Runners on 2B and 3B,2,3-2,Fastball,Opposite,817
+Runners on 2B and 3B,2,3-2,Fastball,Straight,734
+Runners on 2B and 3B,2,3-2,Offspeed,Opposite,204
+Runners on 2B and 3B,2,3-2,Offspeed,Straight,89
+Runners on 3B,0,0-0,Breaking,Opposite,276
+Runners on 3B,0,0-0,Breaking,Straight,290
+Runners on 3B,0,0-0,Fastball,Opposite,471
+Runners on 3B,0,0-0,Fastball,Straight,454
+Runners on 3B,0,0-0,Offspeed,Opposite,124
+Runners on 3B,0,0-0,Offspeed,Straight,27
+Runners on 3B,0,0-1,Breaking,Opposite,105
+Runners on 3B,0,0-1,Breaking,Straight,156
+Runners on 3B,0,0-1,Fastball,Opposite,233
+Runners on 3B,0,0-1,Fastball,Straight,218
+Runners on 3B,0,0-1,Offspeed,Opposite,76
+Runners on 3B,0,0-1,Offspeed,Straight,22
+Runners on 3B,0,0-2,Breaking,Opposite,78
+Runners on 3B,0,0-2,Breaking,Straight,105
+Runners on 3B,0,0-2,Fastball,Opposite,113
+Runners on 3B,0,0-2,Fastball,Straight,81
+Runners on 3B,0,0-2,Offspeed,Opposite,46
+Runners on 3B,0,0-2,Offspeed,Straight,18
+Runners on 3B,0,1-0,Breaking,Opposite,113
+Runners on 3B,0,1-0,Breaking,Straight,128
+Runners on 3B,0,1-0,Fastball,Opposite,206
+Runners on 3B,0,1-0,Fastball,Straight,202
+Runners on 3B,0,1-0,Offspeed,Opposite,84
+Runners on 3B,0,1-0,Offspeed,Straight,19
+Runners on 3B,0,1-1,Breaking,Opposite,121
+Runners on 3B,0,1-1,Breaking,Straight,133
+Runners on 3B,0,1-1,Fastball,Opposite,203
+Runners on 3B,0,1-1,Fastball,Straight,202
+Runners on 3B,0,1-1,Offspeed,Opposite,79
+Runners on 3B,0,1-1,Offspeed,Straight,28
+Runners on 3B,0,1-2,Breaking,Opposite,133
+Runners on 3B,0,1-2,Breaking,Straight,175
+Runners on 3B,0,1-2,Fastball,Opposite,193
+Runners on 3B,0,1-2,Fastball,Straight,178
+Runners on 3B,0,1-2,Offspeed,Opposite,76
+Runners on 3B,0,1-2,Offspeed,Straight,34
+Runners on 3B,0,2-0,Breaking,Opposite,40
+Runners on 3B,0,2-0,Breaking,Straight,53
+Runners on 3B,0,2-0,Fastball,Opposite,109
+Runners on 3B,0,2-0,Fastball,Straight,77
+Runners on 3B,0,2-0,Offspeed,Opposite,35
+Runners on 3B,0,2-0,Offspeed,Straight,11
+Runners on 3B,0,2-1,Breaking,Opposite,81
+Runners on 3B,0,2-1,Breaking,Straight,68
+Runners on 3B,0,2-1,Fastball,Opposite,134
+Runners on 3B,0,2-1,Fastball,Straight,144
+Runners on 3B,0,2-1,Offspeed,Opposite,54
+Runners on 3B,0,2-1,Offspeed,Straight,14
+Runners on 3B,0,2-2,Breaking,Opposite,148
+Runners on 3B,0,2-2,Breaking,Straight,178
+Runners on 3B,0,2-2,Fastball,Opposite,199
+Runners on 3B,0,2-2,Fastball,Straight,188
+Runners on 3B,0,2-2,Offspeed,Opposite,80
+Runners on 3B,0,2-2,Offspeed,Straight,28
+Runners on 3B,0,3-0,Breaking,Opposite,4
+Runners on 3B,0,3-0,Breaking,Straight,10
+Runners on 3B,0,3-0,Fastball,Opposite,69
+Runners on 3B,0,3-0,Fastball,Straight,44
+Runners on 3B,0,3-0,Offspeed,Opposite,1
+Runners on 3B,0,3-0,Offspeed,Straight,0
+Runners on 3B,0,3-1,Breaking,Opposite,34
+Runners on 3B,0,3-1,Breaking,Straight,30
+Runners on 3B,0,3-1,Fastball,Opposite,100
+Runners on 3B,0,3-1,Fastball,Straight,67
+Runners on 3B,0,3-1,Offspeed,Opposite,26
+Runners on 3B,0,3-1,Offspeed,Straight,5
+Runners on 3B,0,3-2,Breaking,Opposite,112
+Runners on 3B,0,3-2,Breaking,Straight,102
+Runners on 3B,0,3-2,Fastball,Opposite,177
+Runners on 3B,0,3-2,Fastball,Straight,159
+Runners on 3B,0,3-2,Offspeed,Opposite,41
+Runners on 3B,0,3-2,Offspeed,Straight,15
+Runners on 3B,1,0-0,Breaking,Opposite,1316
+Runners on 3B,1,0-0,Breaking,Straight,1536
+Runners on 3B,1,0-0,Fastball,Opposite,2060
+Runners on 3B,1,0-0,Fastball,Straight,2106
+Runners on 3B,1,0-0,Offspeed,Opposite,530
+Runners on 3B,1,0-0,Offspeed,Straight,130
+Runners on 3B,1,0-1,Breaking,Opposite,456
+Runners on 3B,1,0-1,Breaking,Straight,704
+Runners on 3B,1,0-1,Fastball,Opposite,1059
+Runners on 3B,1,0-1,Fastball,Straight,996
+Runners on 3B,1,0-1,Offspeed,Opposite,324
+Runners on 3B,1,0-1,Offspeed,Straight,101
+Runners on 3B,1,0-2,Breaking,Opposite,359
+Runners on 3B,1,0-2,Breaking,Straight,491
+Runners on 3B,1,0-2,Fastball,Opposite,531
+Runners on 3B,1,0-2,Fastball,Straight,491
+Runners on 3B,1,0-2,Offspeed,Opposite,132
+Runners on 3B,1,0-2,Offspeed,Straight,63
+Runners on 3B,1,1-0,Breaking,Opposite,477
+Runners on 3B,1,1-0,Breaking,Straight,555
+Runners on 3B,1,1-0,Fastball,Opposite,890
+Runners on 3B,1,1-0,Fastball,Straight,891
+Runners on 3B,1,1-0,Offspeed,Opposite,353
+Runners on 3B,1,1-0,Offspeed,Straight,76
+Runners on 3B,1,1-1,Breaking,Opposite,460
+Runners on 3B,1,1-1,Breaking,Straight,535
+Runners on 3B,1,1-1,Fastball,Opposite,917
+Runners on 3B,1,1-1,Fastball,Straight,843
+Runners on 3B,1,1-1,Offspeed,Opposite,267
+Runners on 3B,1,1-1,Offspeed,Straight,93
+Runners on 3B,1,1-2,Breaking,Opposite,554
+Runners on 3B,1,1-2,Breaking,Straight,643
+Runners on 3B,1,1-2,Fastball,Opposite,752
+Runners on 3B,1,1-2,Fastball,Straight,697
+Runners on 3B,1,1-2,Offspeed,Opposite,255
+Runners on 3B,1,1-2,Offspeed,Straight,92
+Runners on 3B,1,2-0,Breaking,Opposite,184
+Runners on 3B,1,2-0,Breaking,Straight,211
+Runners on 3B,1,2-0,Fastball,Opposite,346
+Runners on 3B,1,2-0,Fastball,Straight,335
+Runners on 3B,1,2-0,Offspeed,Opposite,150
+Runners on 3B,1,2-0,Offspeed,Straight,29
+Runners on 3B,1,2-1,Breaking,Opposite,301
+Runners on 3B,1,2-1,Breaking,Straight,305
+Runners on 3B,1,2-1,Fastball,Opposite,500
+Runners on 3B,1,2-1,Fastball,Straight,503
+Runners on 3B,1,2-1,Offspeed,Opposite,204
+Runners on 3B,1,2-1,Offspeed,Straight,49
+Runners on 3B,1,2-2,Breaking,Opposite,526
+Runners on 3B,1,2-2,Breaking,Straight,527
+Runners on 3B,1,2-2,Fastball,Opposite,730
+Runners on 3B,1,2-2,Fastball,Straight,686
+Runners on 3B,1,2-2,Offspeed,Opposite,269
+Runners on 3B,1,2-2,Offspeed,Straight,110
+Runners on 3B,1,3-0,Breaking,Opposite,25
+Runners on 3B,1,3-0,Breaking,Straight,24
+Runners on 3B,1,3-0,Fastball,Opposite,233
+Runners on 3B,1,3-0,Fastball,Straight,170
+Runners on 3B,1,3-0,Offspeed,Opposite,23
+Runners on 3B,1,3-0,Offspeed,Straight,2
+Runners on 3B,1,3-1,Breaking,Opposite,128
+Runners on 3B,1,3-1,Breaking,Straight,122
+Runners on 3B,1,3-1,Fastball,Opposite,299
+Runners on 3B,1,3-1,Fastball,Straight,232
+Runners on 3B,1,3-1,Offspeed,Opposite,83
+Runners on 3B,1,3-1,Offspeed,Straight,24
+Runners on 3B,1,3-2,Breaking,Opposite,367
+Runners on 3B,1,3-2,Breaking,Straight,324
+Runners on 3B,1,3-2,Fastball,Opposite,621
+Runners on 3B,1,3-2,Fastball,Straight,475
+Runners on 3B,1,3-2,Offspeed,Opposite,165
+Runners on 3B,1,3-2,Offspeed,Straight,66
+Runners on 3B,2,0-0,Breaking,Opposite,2149
+Runners on 3B,2,0-0,Breaking,Straight,2472
+Runners on 3B,2,0-0,Fastball,Opposite,3774
+Runners on 3B,2,0-0,Fastball,Straight,3513
+Runners on 3B,2,0-0,Offspeed,Opposite,941
+Runners on 3B,2,0-0,Offspeed,Straight,206
+Runners on 3B,2,0-1,Breaking,Opposite,804
+Runners on 3B,2,0-1,Breaking,Straight,1215
+Runners on 3B,2,0-1,Fastball,Opposite,1881
+Runners on 3B,2,0-1,Fastball,Straight,1696
+Runners on 3B,2,0-1,Offspeed,Opposite,591
+Runners on 3B,2,0-1,Offspeed,Straight,141
+Runners on 3B,2,0-2,Breaking,Opposite,541
+Runners on 3B,2,0-2,Breaking,Straight,756
+Runners on 3B,2,0-2,Fastball,Opposite,946
+Runners on 3B,2,0-2,Fastball,Straight,798
+Runners on 3B,2,0-2,Offspeed,Opposite,247
+Runners on 3B,2,0-2,Offspeed,Straight,99
+Runners on 3B,2,1-0,Breaking,Opposite,767
+Runners on 3B,2,1-0,Breaking,Straight,952
+Runners on 3B,2,1-0,Fastball,Opposite,1691
+Runners on 3B,2,1-0,Fastball,Straight,1524
+Runners on 3B,2,1-0,Offspeed,Opposite,595
+Runners on 3B,2,1-0,Offspeed,Straight,121
+Runners on 3B,2,1-1,Breaking,Opposite,796
+Runners on 3B,2,1-1,Breaking,Straight,948
+Runners on 3B,2,1-1,Fastball,Opposite,1577
+Runners on 3B,2,1-1,Fastball,Straight,1469
+Runners on 3B,2,1-1,Offspeed,Opposite,568
+Runners on 3B,2,1-1,Offspeed,Straight,158
+Runners on 3B,2,1-2,Breaking,Opposite,934
+Runners on 3B,2,1-2,Breaking,Straight,1115
+Runners on 3B,2,1-2,Fastball,Opposite,1418
+Runners on 3B,2,1-2,Fastball,Straight,1166
+Runners on 3B,2,1-2,Offspeed,Opposite,435
+Runners on 3B,2,1-2,Offspeed,Straight,173
+Runners on 3B,2,2-0,Breaking,Opposite,289
+Runners on 3B,2,2-0,Breaking,Straight,315
+Runners on 3B,2,2-0,Fastball,Opposite,684
+Runners on 3B,2,2-0,Fastball,Straight,596
+Runners on 3B,2,2-0,Offspeed,Opposite,242
+Runners on 3B,2,2-0,Offspeed,Straight,77
+Runners on 3B,2,2-1,Breaking,Opposite,505
+Runners on 3B,2,2-1,Breaking,Straight,564
+Runners on 3B,2,2-1,Fastball,Opposite,977
+Runners on 3B,2,2-1,Fastball,Straight,876
+Runners on 3B,2,2-1,Offspeed,Opposite,308
+Runners on 3B,2,2-1,Offspeed,Straight,102
+Runners on 3B,2,2-2,Breaking,Opposite,890
+Runners on 3B,2,2-2,Breaking,Straight,987
+Runners on 3B,2,2-2,Fastball,Opposite,1378
+Runners on 3B,2,2-2,Fastball,Straight,1234
+Runners on 3B,2,2-2,Offspeed,Opposite,459
+Runners on 3B,2,2-2,Offspeed,Straight,166
+Runners on 3B,2,3-0,Breaking,Opposite,35
+Runners on 3B,2,3-0,Breaking,Straight,35
+Runners on 3B,2,3-0,Fastball,Opposite,387
+Runners on 3B,2,3-0,Fastball,Straight,269
+Runners on 3B,2,3-0,Offspeed,Opposite,23
+Runners on 3B,2,3-0,Offspeed,Straight,6
+Runners on 3B,2,3-1,Breaking,Opposite,183
+Runners on 3B,2,3-1,Breaking,Straight,170
+Runners on 3B,2,3-1,Fastball,Opposite,556
+Runners on 3B,2,3-1,Fastball,Straight,439
+Runners on 3B,2,3-1,Offspeed,Opposite,111
+Runners on 3B,2,3-1,Offspeed,Straight,37
+Runners on 3B,2,3-2,Breaking,Opposite,599
+Runners on 3B,2,3-2,Breaking,Straight,555
+Runners on 3B,2,3-2,Fastball,Opposite,1099
+Runners on 3B,2,3-2,Fastball,Straight,891
+Runners on 3B,2,3-2,Offspeed,Opposite,281
+Runners on 3B,2,3-2,Offspeed,Straight,120

@@ -1,0 +1,66 @@
+LOGISTIC REGRESSION - 5-FOLD CROSS-VALIDATION
+==================================================
+
+Model: Logistic Regression
+C: 0.01
+Maximum iterations: 1000
+Class weight: balanced
+Cross-validation: GroupKFold (5 folds)
+Grouping variable: game_pk
+Training dataset: data/gold/ml_classification_train.csv
+Training observations: 2,521,830
+Training games: 11,643
+
+FOLD RESULTS
+--------------------------------------------------
+
+Fold 1
+Accuracy:  0.561190
+Precision: 0.474797
+Recall:    0.538182
+F1:        0.504507
+ROC-AUC:   0.577046
+
+Fold 2
+Accuracy:  0.562791
+Precision: 0.477040
+Recall:    0.541613
+F1:        0.507280
+ROC-AUC:   0.578278
+
+Fold 3
+Accuracy:  0.563145
+Precision: 0.477326
+Recall:    0.536634
+F1:        0.505246
+ROC-AUC:   0.578276
+
+Fold 4
+Accuracy:  0.562201
+Precision: 0.477246
+Recall:    0.540304
+F1:        0.506821
+ROC-AUC:   0.577915
+
+Fold 5
+Accuracy:  0.561208
+Precision: 0.475415
+Recall:    0.538228
+F1:        0.504875
+ROC-AUC:   0.576743
+
+AVERAGE CROSS-VALIDATION RESULTS
+--------------------------------------------------
+Mean Accuracy:  0.562107
+Mean Precision: 0.476365
+Mean Recall:    0.538992
+Mean F1:        0.505746
+Mean ROC-AUC:   0.577652
+
+STANDARD DEVIATION ACROSS FOLDS
+--------------------------------------------------
+Accuracy Std:  0.000801
+Precision Std: 0.001050
+Recall Std:    0.001754
+F1 Std:        0.001100
+ROC-AUC Std:   0.000639

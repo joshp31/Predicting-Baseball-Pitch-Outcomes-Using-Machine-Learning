@@ -1,0 +1,49 @@
+FINAL LIGHTGBM CLASSIFICATION - TEST SET EVALUATION
+=======================================================
+
+Model: LightGBM Classifier
+Number of trees: 300
+Learning rate: 0.1
+Maximum depth: 8
+Number of leaves: 31
+Minimum child samples: 50
+Subsample: 0.1
+Column subsample per tree: 0.8
+L2 regularization: 1.0
+Class weight: balanced
+Classification threshold: 0.46
+
+DATASET INFORMATION
+-------------------------------------------------------
+Training dataset: data/gold/ml_classification_train.csv
+Testing dataset: data/gold/ml_classification_test.csv
+Training observations: 2,521,830
+Testing observations: 631,667
+
+TEST SET EVALUATION RESULTS
+-------------------------------------------------------
+Accuracy:  0.800792
+Precision: 0.752747
+Recall:    0.775016
+F1:        0.763719
+ROC-AUC:   0.863345
+
+CONFUSION MATRIX
+-------------------------------------------------------
+Rows: Actual classes
+Columns: Predicted classes
+
+                 Predicted 0    Predicted 1
+Actual 0         302,472            66,798
+Actual 1         59,035            203,362
+
+CLASSIFICATION REPORT
+-------------------------------------------------------
+              precision    recall  f1-score   support
+
+           0       0.84      0.82      0.83    369270
+           1       0.75      0.78      0.76    262397
+
+    accuracy                           0.80    631667
+   macro avg       0.79      0.80      0.80    631667
+weighted avg       0.80      0.80      0.80    631667

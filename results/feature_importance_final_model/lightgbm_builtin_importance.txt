@@ -1,0 +1,150 @@
+LIGHTGBM BUILT-IN FEATURE IMPORTANCE
+=======================================================
+
+Model: Final LightGBM Classifier
+Importance methods: Gain and Split
+Primary ranking: Gain
+Categorical features: Aggregated by original feature
+
+FEATURE IMPORTANCE DEFINITIONS
+-------------------------------------------------------
+Gain importance: Total improvement in the model's objective function from splits using a feature.
+Split importance: Number of times a feature is used to split the data across all trees.
+
+FEATURE IMPORTANCE RANKINGS
+-------------------------------------------------------
+  1. plate_x
+     Gain: 303,891.22 (41.66%)
+     Splits: 1,133 (12.59%)
+
+  2. plate_z
+     Gain: 281,298.44 (38.57%)
+     Splits: 1,127 (12.52%)
+
+  3. pfx_x
+     Gain: 26,779.94 (3.67%)
+     Splits: 698 (7.76%)
+
+  4. pfx_z
+     Gain: 25,040.22 (3.43%)
+     Splits: 599 (6.66%)
+
+  5. strikes
+     Gain: 14,379.75 (1.97%)
+     Splits: 247 (2.74%)
+
+  6. release_speed
+     Gain: 7,354.75 (1.01%)
+     Splits: 398 (4.42%)
+
+  7. spin_axis
+     Gain: 7,270.48 (1.00%)
+     Splits: 456 (5.07%)
+
+  8. pitch_type
+     Gain: 6,769.93 (0.93%)
+     Splits: 226 (2.51%)
+
+  9. total_movement
+     Gain: 5,948.58 (0.82%)
+     Splits: 439 (4.88%)
+
+ 10. release_spin_rate
+     Gain: 5,395.16 (0.74%)
+     Splits: 438 (4.87%)
+
+ 11. effective_speed
+     Gain: 4,806.30 (0.66%)
+     Splits: 360 (4.00%)
+
+ 12. stand
+     Gain: 4,466.91 (0.61%)
+     Splits: 130 (1.44%)
+
+ 13. previous_release_speed
+     Gain: 4,111.04 (0.56%)
+     Splits: 382 (4.24%)
+
+ 14. velocity_difference
+     Gain: 4,048.79 (0.56%)
+     Splits: 370 (4.11%)
+
+ 15. movement_difference
+     Gain: 3,591.68 (0.49%)
+     Splits: 348 (3.87%)
+
+ 16. previous_total_movement
+     Gain: 3,324.48 (0.46%)
+     Splits: 335 (3.72%)
+
+ 17. count
+     Gain: 3,205.77 (0.44%)
+     Splits: 184 (2.04%)
+
+ 18. balls
+     Gain: 3,173.84 (0.44%)
+     Splits: 60 (0.67%)
+
+ 19. release_extension
+     Gain: 2,548.98 (0.35%)
+     Splits: 254 (2.82%)
+
+ 20. pitch_number
+     Gain: 1,948.16 (0.27%)
+     Splits: 133 (1.48%)
+
+ 21. two_strikes
+     Gain: 1,794.78 (0.25%)
+     Splits: 35 (0.39%)
+
+ 22. inning
+     Gain: 1,590.11 (0.22%)
+     Splits: 145 (1.61%)
+
+ 23. previous_pitch_type
+     Gain: 1,361.28 (0.19%)
+     Splits: 129 (1.43%)
+
+ 24. p_throws
+     Gain: 1,182.62 (0.16%)
+     Splits: 57 (0.63%)
+
+ 25. on_3b
+     Gain: 921.18 (0.13%)
+     Splits: 63 (0.70%)
+
+ 26. runners_on_base
+     Gain: 770.41 (0.11%)
+     Splits: 66 (0.73%)
+
+ 27. handedness_matchup
+     Gain: 761.79 (0.10%)
+     Splits: 45 (0.50%)
+
+ 28. outs_when_up
+     Gain: 612.17 (0.08%)
+     Splits: 60 (0.67%)
+
+ 29. same_pitch_type
+     Gain: 314.11 (0.04%)
+     Splits: 19 (0.21%)
+
+ 30. runners_in_scoring_position
+     Gain: 304.03 (0.04%)
+     Splits: 28 (0.31%)
+
+ 31. on_2b
+     Gain: 196.95 (0.03%)
+     Splits: 17 (0.19%)
+
+ 32. on_1b
+     Gain: 195.70 (0.03%)
+     Splits: 18 (0.20%)
+
+ 33. three_balls
+     Gain: 9.70 (0.00%)
+     Splits: 1 (0.01%)
+
+ 34. bases_loaded
+     Gain: 0.00 (0.00%)
+     Splits: 0 (0.00%)
