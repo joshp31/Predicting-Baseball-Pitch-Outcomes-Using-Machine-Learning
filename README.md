@@ -29,6 +29,10 @@ Selected fields include game and pitch identifiers, pitch labels, velocity, spin
 
 The `data/` folder is not pushed to GitHub because it is too large. The data can be obtained by running the data ingestion pipeline, but ingestion may take substantial time and memory.
 
+### Download project data and model checkpoint
+
+The project datasets and trained model checkpoint are available in this [public Google Drive folder](https://drive.google.com/drive/folders/12B4z8UWxt9B8Ql66DmyNW8-AVwz-dpbU?usp=sharing). Download the data folders into the repository's `data/` directory, preserving their folder structure. Download `lightgbm_final_model.pkl` into `results/final_model/` to use the saved final model.
+
 ## Target variable
 
 The classification target is `pitch_outcome`, created in `src/data_engineering/gold_ml_classification.py`:
@@ -89,7 +93,7 @@ The clustering transform retains pitch labels and physical measurements: release
 
 ## Training, validation, and metrics
 
-The classification split is made by **game**, not by pitch: `GroupShuffleSplit` holds out 20% of games with `random_state=42` and asserts that no `game_pk` is shared between train and test. The saved split contains **2,521,830 training pitches** and **631,667 test pitches**.
+The classification split is made by **game**, not by pitch: `GroupShuffleSplit` holds out 20% of games with `random_state=42` and asserts that no `game_pk` is shared between train and test. The saved split contains **2,521,583 training pitches** and **631,700 test pitches**.
 
 Classifier comparisons and hyperparameter tuning use five-fold `GroupKFold` cross-validation grouped by `game_pk` on the training partition. The threshold-tuning script generates out-of-fold training probabilities and searches thresholds from 0.30 to 0.70 in increments of 0.01. The held-out test data is not used to select the threshold. The final model is fitted on the full training split and evaluated on the held-out test split.
 
@@ -101,21 +105,21 @@ The values below are means from the saved 5-fold training cross-validation repor
 
 | Classifier | Accuracy | Precision | Recall | F1 (primary) | ROC-AUC |
 |---|---:|---:|---:|---:|---:|
-| Logistic Regression | 0.562107 | 0.476365 | 0.538992 | 0.505746 | 0.577652 |
-| Elastic Net Logistic Regression | 0.562274 | 0.476530 | 0.538905 | 0.505801 | 0.577654 |
-| Random Forest | 0.800462 | 0.778289 | 0.727074 | 0.751809 | 0.852020 |
-| Gradient Boosting | 0.786440 | 0.786492 | 0.667417 | 0.722064 | 0.837618 |
-| Histogram Gradient Boosting | 0.801948 | 0.785251 | 0.720598 | 0.751534 | 0.854357 |
-| XGBoost | 0.801194 | 0.789750 | 0.710997 | 0.748305 | 0.853871 |
-| LightGBM (initial comparison) | 0.804515 | 0.769260 | 0.756663 | **0.762909** | 0.863778 |
-| Multi-Layer Perceptron (MLP) | **0.809608** | 0.819010 | 0.696132 | 0.752367 | **0.866863** |
-| Linear SVC | 0.562126 | 0.476360 | 0.538372 | 0.505467 | 0.577746 |
+| Logistic Regression | 0.563970 | 0.479035 | 0.538724 | 0.507124 | 0.578704 |
+| Elastic Net Logistic Regression | 0.564008 | 0.479075 | 0.538773 | 0.507168 | 0.578714 |
+| Random Forest | 0.798963 | 0.765356 | 0.745865 | 0.755484 | 0.852662 |
+| Gradient Boosting | 0.787668 | 0.787767 | 0.670867 | 0.724600 | 0.838427 |
+| Histogram Gradient Boosting | 0.802382 | 0.786782 | 0.720726 | 0.752305 | 0.855242 |
+| XGBoost | 0.801305 | 0.789858 | 0.712340 | 0.749098 | 0.854455 |
+| LightGBM (initial comparison) | 0.804945 | 0.770369 | 0.757295 | **0.763775** | 0.864386 |
+| Multi-Layer Perceptron (MLP) | **0.810403** | 0.811652 | 0.709504 | 0.757046 | **0.867526** |
+| Linear SVC | 0.563908 | 0.478957 | 0.538344 | 0.506911 | 0.578778 |
 
 The initial LightGBM configuration had the highest F1 in this comparison; the MLP had the highest accuracy and ROC-AUC. The LightGBM row is the initial 200-tree model, not the later tuned configuration.
 
 ## Selected LightGBM model and test results
 
-The LightGBM tuning script evaluates 12 fixed configurations with grouped cross-validation and ranks them by mean F1. Configuration 12 was selected (saved mean CV F1 **0.763282**). Its tuned hyperparameters are:
+The LightGBM tuning script evaluates 12 fixed configurations with grouped cross-validation and ranks them by mean F1. Configuration 12 was selected (saved mean CV F1 **0.764238**). Its tuned hyperparameters are:
 
 | Hyperparameter | Value |
 |---|---:|
@@ -131,7 +135,7 @@ The LightGBM tuning script evaluates 12 fixed configurations with grouped cross-
 | `class_weight` | `balanced` |
 | `random_state` | 42 |
 
-The threshold search selected **0.46** using out-of-fold training predictions. Its OOF F1 was **0.764077**, compared with **0.763282** at threshold 0.50.
+The threshold search selected **0.46** using out-of-fold training predictions. Its OOF F1 was **0.764967**, compared with **0.764239** at threshold 0.50.
 
 The tuning and threshold scripts write their results to reports. The final training script currently specifies the selected hyperparameters and threshold as constants; it does not parse those reports. The values in that script match the selected configuration and threshold reported here.
 
@@ -139,18 +143,18 @@ The final held-out test metrics, verified against `results/final_model/lightgbm_
 
 | Test metric | Result |
 |---|---:|
-| Accuracy | 0.800792 |
-| Precision | 0.752747 |
-| Recall | 0.775016 |
-| **F1 (primary)** | **0.763719** |
-| ROC-AUC | 0.863345 |
+| Accuracy | 0.801657 |
+| Precision | 0.754605 |
+| Recall | 0.775603 |
+| **F1 (primary)** | **0.764960** |
+| ROC-AUC | 0.863978 |
 
 Confusion matrix (rows are actual classes, columns are predicted classes):
 
 |  | Predicted 0 | Predicted 1 |
 |---|---:|---:|
-| Actual 0 | 302,472 | 66,798 |
-| Actual 1 | 59,035 | 203,362 |
+| Actual 0 | 302,518 | 66,304 |
+| Actual 1 | 58,989 | 203,889 |
 
 The final script saves the fitted preprocessing/model pipeline and threshold to `results/final_model/lightgbm_final_model.pkl`, and writes the evaluation report to `results/final_model/lightgbm_final_test_results.txt`.
 
@@ -160,11 +164,11 @@ The three feature-importance scripts use the saved final LightGBM model. Categor
 
 | Method | Evaluation setup | Leading results |
 |---|---|---|
-| LightGBM built-in gain and split | Full fitted model; gain is the primary ranking | `plate_x`: 41.66% of total gain; `plate_z`: 38.57%; then `pfx_x` and `pfx_z` |
-| Permutation importance | 50,000 sampled test rows; 5 repeats; F1 at threshold 0.46 | `plate_x`: mean F1 decrease 0.180430; `plate_z`: 0.179688; then `pfx_x` and `pfx_z` |
-| SHAP (`TreeExplainer`) | 5,000 sampled test rows; class 1 | `plate_x`: mean absolute SHAP 1.038894; `plate_z`: 1.017946; then `pfx_x` and `pfx_z` |
+| LightGBM built-in gain and split | Full fitted model; gain is the primary ranking | `plate_x`: 43.10% of total gain; `plate_z`: 37.23%; then `pfx_x` and `pfx_z` |
+| Permutation importance | 50,000 sampled test rows; 5 repeats; F1 at threshold 0.46 | `plate_z`: mean F1 decrease 0.181048; `plate_x`: 0.179038; then `pfx_x` and `pfx_z` |
+| SHAP (`TreeExplainer`) | 5,000 sampled test rows; class 1 | `plate_z`: mean absolute SHAP 1.033032; `plate_x`: 1.026048; then `pfx_z` and `pfx_x` |
 
-Pitch location dominates all three rankings. Built-in gain reports 80.23% combined for `plate_x` and `plate_z` (41.66% + 38.57%). This is a key reason the model must not be interpreted as a purely pre-pitch predictor. These importance measures describe model associations, not causal effects. SHAP positive values push toward class 1 and negative values toward class 0.
+Pitch location dominates all three rankings. Built-in gain reports 80.33% combined for `plate_x` and `plate_z` (43.10% + 37.23%). This is a key reason the model must not be interpreted as a purely pre-pitch predictor. These importance measures describe model associations, not causal effects. SHAP positive values push toward class 1 and negative values toward class 0.
 
 The scripts write text reports and PNG visualizations to `results/feature_importance_final_model/`.
 
@@ -180,10 +184,10 @@ Model 1 compares handedness matchups across balls-strikes counts, outs, and the 
 
 | Matchup | Pitches | Mean adjusted `delta_run_exp` |
 |---|---:|---:|
-| Straight | 1,924,803 | -0.003435 |
-| Opposite | 2,345,583 | +0.003493 |
+| Straight | 1,924,818 | -0.003406 |
+| Opposite | 2,345,598 | +0.003463 |
 
-The overall straight-minus-opposite difference is **-0.006928**. These means aggregate over all game states; the saved CSV contains the group summary and difference.
+The overall straight-minus-opposite difference is **-0.006870**. These means aggregate over all game states; the saved CSV contains the group summary and difference.
 
 ### Model 2 — handedness by pitch category
 
@@ -191,9 +195,9 @@ Model 2 adds three broad pitch categories: Fastball, Breaking, and Offspeed. The
 
 | Pitch category | Straight n | Straight mean | Opposite n | Opposite mean | Difference |
 |---|---:|---:|---:|---:|---:|
-| Fastball | 1,097,271 | -0.002289 | 1,289,237 | +0.002075 | -0.004364 |
-| Breaking | 692,479 | -0.002224 | 606,373 | +0.001179 | -0.003403 |
-| Offspeed | 131,112 | +0.002744 | 446,260 | +0.000678 | +0.002066 |
+| Fastball | 1,097,207 | -0.002278 | 1,289,211 | +0.002067 | -0.004345 |
+| Breaking | 692,537 | -0.002188 | 606,378 | +0.001097 | -0.003284 |
+| Offspeed | 131,103 | +0.002694 | 446,277 | +0.000741 | +0.001953 |
 
 The direction of the matchup difference is not uniform across categories: straight-minus-opposite is negative for fastballs and breaking pitches, and positive for offspeed pitches.
 
@@ -203,19 +207,19 @@ Model 3 replaces broad categories with the individual pitch names present in the
 
 | Pitch type | Total n | Straight mean | Opposite mean | Difference |
 |---|---:|---:|---:|---:|
-| 4-Seam Fastball | 1,388,848 | -0.000752 | +0.001825 | -0.002576 |
-| Changeup | 462,685 | +0.003000 | +0.001140 | +0.001861 |
-| Curveball | 286,968 | +0.003024 | +0.001409 | +0.001615 |
-| Cutter | 328,226 | -0.003604 | +0.001972 | -0.005576 |
-| Eephus | 3,779 | +0.050701 | +0.048281 | +0.002420 |
-| Knuckle Curve | 84,611 | +0.000951 | +0.000451 | +0.000500 |
-| Knuckleball | 1,825 | +0.034179 | +0.014880 | +0.019299 |
-| Screwball | 235 | +0.015415 | +0.017107 | -0.001692 |
-| Sinker | 669,434 | -0.004076 | +0.002872 | -0.006948 |
-| Slider | 646,668 | -0.003099 | +0.000525 | -0.003624 |
-| Slurve | 19,672 | -0.003690 | +0.001174 | -0.004864 |
-| Splitter | 109,083 | -0.001484 | -0.002916 | +0.001432 |
-| Sweeper | 260,698 | -0.003823 | +0.002918 | -0.006741 |
+| 4-Seam Fastball | 1,388,860 | -0.000737 | +0.001810 | -0.002547 |
+| Changeup | 462,665 | +0.002882 | +0.001205 | +0.001677 |
+| Curveball | 286,960 | +0.002848 | +0.001252 | +0.001596 |
+| Cutter | 328,101 | -0.003532 | +0.001955 | -0.005487 |
+| Eephus | 3,820 | +0.050386 | +0.048886 | +0.001500 |
+| Knuckle Curve | 84,610 | +0.000605 | -0.000056 | +0.000661 |
+| Knuckleball | 1,828 | +0.033468 | +0.013842 | +0.019626 |
+| Screwball | 235 | +0.015178 | +0.017528 | -0.002350 |
+| Sinker | 669,457 | -0.004089 | +0.002891 | -0.006981 |
+| Slider | 645,033 | -0.003035 | +0.000592 | -0.003627 |
+| Slurve | 19,669 | -0.003735 | +0.000889 | -0.004624 |
+| Splitter | 109,067 | -0.001346 | -0.002876 | +0.001530 |
+| Sweeper | 262,408 | -0.003640 | +0.002806 | -0.006446 |
 
 The result varies substantially by pitch type. Rare pitch means, especially Screwball, Eephus, and Knuckleball, have much smaller support than common pitches and should be treated cautiously.
 
@@ -225,15 +229,15 @@ Model 4 compares the sequence of the **previous pitch category → current pitch
 
 | Previous → current category | Total n | Straight mean | Opposite mean | Difference |
 |---|---:|---:|---:|---:|
-| Fastball → Fastball | 1,025,197 | -0.004825 | -0.000255 | -0.004570 |
-| Breaking → Fastball | 482,994 | +0.000538 | +0.005925 | -0.005387 |
-| Offspeed → Fastball | 213,978 | +0.005782 | +0.006381 | -0.000599 |
-| Fastball → Breaking | 502,678 | +0.000135 | +0.004695 | -0.004561 |
-| Breaking → Breaking | 385,779 | -0.006155 | -0.003128 | -0.003027 |
-| Offspeed → Breaking | 72,991 | -0.003263 | +0.000491 | -0.003754 |
-| Fastball → Offspeed | 245,504 | +0.005540 | +0.003883 | +0.001657 |
-| Breaking → Offspeed | 105,760 | +0.000258 | -0.001146 | +0.001405 |
-| Offspeed → Offspeed | 131,582 | -0.001929 | -0.004359 | +0.002430 |
+| Fastball → Fastball | 1,025,106 | -0.004843 | -0.000266 | -0.004577 |
+| Breaking → Fastball | 483,020 | +0.000505 | +0.005855 | -0.005350 |
+| Offspeed → Fastball | 213,967 | +0.005899 | +0.006432 | -0.000534 |
+| Fastball → Breaking | 502,711 | +0.000128 | +0.004477 | -0.004349 |
+| Breaking → Breaking | 385,810 | -0.006046 | -0.003154 | -0.002891 |
+| Offspeed → Breaking | 72,995 | -0.003174 | +0.000541 | -0.003715 |
+| Fastball → Offspeed | 245,496 | +0.005434 | +0.003937 | +0.001497 |
+| Breaking → Offspeed | 105,759 | +0.000143 | -0.000946 | +0.001089 |
+| Offspeed → Offspeed | 131,591 | -0.001699 | -0.004071 | +0.002372 |
 
 The handedness difference depends on the sequence: it is negative for six of the nine category transitions and positive for the three sequences ending in Offspeed after Fastball, Breaking, or Offspeed categories, respectively (see table for exact values).
 
@@ -243,16 +247,16 @@ Model 5 expands the sequence analysis from broad categories to individual pitch 
 
 | Previous → current pitch | Total n | Straight mean | Opposite mean | Difference |
 |---|---:|---:|---:|---:|
-| 4-Seam Fastball → 4-Seam Fastball | 465,066 | -0.004274 | -0.002186 | -0.002089 |
-| Sinker → Sinker | 186,222 | -0.006243 | +0.001753 | -0.007996 |
-| Slider → Slider | 177,457 | -0.006141 | -0.005831 | -0.000310 |
-| 4-Seam Fastball → Slider | 162,853 | -0.000668 | +0.004055 | -0.004723 |
-| Slider → 4-Seam Fastball | 153,839 | +0.003183 | +0.006531 | -0.003348 |
-| 4-Seam Fastball → Changeup | 121,748 | +0.008109 | +0.004359 | +0.003750 |
-| Changeup → 4-Seam Fastball | 113,165 | +0.008310 | +0.005592 | +0.002718 |
-| Changeup → Changeup | 99,605 | -0.004453 | -0.003493 | -0.000960 |
+| 4-Seam Fastball → 4-Seam Fastball | 465,061 | -0.004390 | -0.002252 | -0.002138 |
+| Sinker → Sinker | 186,224 | -0.006304 | +0.001875 | -0.008179 |
+| Slider → Slider | 176,911 | -0.006101 | -0.005543 | -0.000558 |
+| 4-Seam Fastball → Slider | 162,828 | -0.000719 | +0.003944 | -0.004664 |
+| Slider → 4-Seam Fastball | 153,825 | +0.003059 | +0.006312 | -0.003253 |
+| 4-Seam Fastball → Changeup | 121,748 | +0.007784 | +0.004510 | +0.003274 |
+| Changeup → 4-Seam Fastball | 113,167 | +0.008517 | +0.005548 | +0.002969 |
+| Changeup → Changeup | 99,596 | -0.004356 | -0.003240 | -0.001117 |
 
-Among sequences with at least 10,000 pitches, the largest absolute handedness mean difference in the saved report is for **Cutter → Slider**: straight mean -0.004982, opposite mean +0.006490, difference **-0.011472** (14,365 pitches). This is still a descriptive subgroup result, not a causal or significance-tested finding.
+Among sequences with at least 10,000 pitches, the largest absolute handedness mean difference in the saved report is for **Cutter → Slider**: straight mean -0.004488, opposite mean +0.006640, difference **-0.011128** (14,369 pitches). This is still a descriptive subgroup result, not a causal or significance-tested finding.
 
 Taken together, Models 1–5 show that adjusted group averages differ by matchup, category, pitch type, and sequence; there is no single uniform handedness effect across all breakdowns. All values are averages over observed data and do not control for every relevant factor. The corresponding saved CSVs and plots are under `results/model_1/analysis/` through `results/model_5/analysis/`.
 
@@ -264,14 +268,14 @@ K-Means and GMM each test three clusters and 13 clusters (the observed pitch-nam
 
 | Algorithm / experiment | Sample | Clusters | Silhouette | Category ARI / NMI | Pitch-name ARI / NMI | Noise |
 |---|---:|---:|---:|---:|---:|---:|
-| MiniBatch K-Means, k=3 | Full cleaned data | 3 | 0.3550 | 0.6982 / 0.6250 | 0.3577 / 0.4696 | — |
-| MiniBatch K-Means, pitch-name count | Full cleaned data | 13 | 0.2300 | 0.1750 / 0.4180 | 0.2721 / 0.4999 | — |
-| GMM, k=3 | 100,000 | 3 | 0.2676 | 0.5529 / 0.4677 | 0.3069 / 0.3715 | — |
-| GMM, pitch-name count | 100,000 | 13 | 0.1499 | 0.1652 / 0.3846 | 0.2364 / 0.4378 | — |
-| DBSCAN, eps=0.8 | 50,000 | 2 | 0.6573 | 0.0055 / 0.0054 | 0.0024 / 0.0099 | 0.48% |
-| DBSCAN, eps=1.0 | 50,000 | 2 | 0.6218 | 0.0037 / 0.0046 | 0.0016 / 0.0101 | 0.25% |
+| MiniBatch K-Means, k=3 | Full cleaned data | 3 | 0.3474 | 0.6791 / 0.6134 | 0.3619 / 0.4694 | — |
+| MiniBatch K-Means, pitch-name count | Full cleaned data | 13 | 0.2599 | 0.2253 / 0.4400 | 0.4090 / 0.5360 | — |
+| GMM, k=3 | 100,000 | 3 | 0.3186 | 0.6068 / 0.5864 | 0.3547 / 0.4642 | — |
+| GMM, pitch-name count | 100,000 | 13 | 0.1243 | 0.1619 / 0.3902 | 0.2276 / 0.4334 | — |
+| DBSCAN, eps=0.8 | 50,000 | 1 | — | 0.0056 / 0.0050 | 0.0024 / 0.0093 | 0.53% |
+| DBSCAN, eps=1.0 | 50,000 | 3 | 0.5952 | 0.0033 / 0.0044 | 0.0015 / 0.0102 | 0.21% |
 
-MiniBatch K-Means with three clusters has the strongest agreement with the broad pitch categories among these experiments (ARI 0.6982, NMI 0.6250). Increasing the cluster count to 13 does not improve category agreement. DBSCAN reports the highest silhouette scores but near-zero ARI/NMI agreement with the known categories and pitch names. This illustrates that geometrically separated clusters need not correspond to baseball pitch labels. Results and generated cluster plots are in `results/clustering/{kmeans,gmm,dbscan}/`.
+MiniBatch K-Means with three clusters has the strongest agreement with the broad pitch categories among these experiments (ARI 0.6791, NMI 0.6134). Increasing the cluster count to 13 improves pitch-name agreement but does not improve agreement with broad categories. DBSCAN's eps=1.0 experiment has a moderate silhouette score but near-zero ARI/NMI agreement with the known categories and pitch names; eps=0.8 produces one cluster, so a silhouette score is not defined. This illustrates that geometrically separated clusters need not correspond to baseball pitch labels. Results and generated cluster plots are in `results/clustering/{kmeans,gmm,dbscan}/`.
 
 ## Repository structure
 
@@ -322,64 +326,43 @@ python -m pip install --upgrade pip
 python -m pip install -r requirements.txt
 ```
 
-### Run the end-to-end classification pipeline
+### Recommended command for grading: final model pipeline
 
-The pipeline script runs the steps in dependency order: ingestion, bronze-to-silver cleanup, classification gold transformation, game-level train/test split, LightGBM hyperparameter tuning, threshold tuning, and final LightGBM fit/test evaluation.
+To reproduce the final classification model and its test results, run:
 
 ```powershell
 python src\pipelines\final_model_pipeline.py
 ```
 
-This pipeline downloads fresh data, so it needs internet access and can take substantial time and memory. It stops on the first failed step. It does **not** run the optional model comparisons, run-expectancy analyses, clustering experiments, or feature-importance scripts.
+This is the recommended pipeline for the grader. It retrieves Statcast data, builds the classification datasets and game-level train/test split, trains the selected LightGBM model with the already selected hyperparameters and threshold, and saves the fitted model and test results under `results/final_model/`. It skips hyperparameter and threshold tuning to avoid repeating those longer experiments. On the project computer, it took about **20 minutes** to run. Internet access is required, and runtime can vary with hardware and network conditions.
 
-### Run optional analyses
+### Run the complete project
 
-The end-to-end classification pipeline does not build the separate run-expectancy or clustering gold datasets. If `data/silver/statcast_data.csv` is already available, create the relevant gold datasets first:
-
-```powershell
-python src\data_engineering\silver_to_gold_model_1.py
-python src\data_engineering\silver_to_gold_model_2.py
-python src\data_engineering\silver_to_gold_model_3.py
-python src\data_engineering\silver_to_gold_model_4.py
-python src\data_engineering\silver_to_gold_model_5.py
-python src\data_engineering\silver_to_gold_clustering.py
-```
-
-If the silver dataset is not present, run ingestion and `bronze_to_silver.py` first. The five run-expectancy analysis scripts then read their corresponding `data/gold/model_N_statcast_data.csv`:
+To run every project workflow, including data preparation, EDA, classifier comparisons and tuning, final model evaluation, feature-importance analyses, clustering, and all five run-expectancy analyses, run:
 
 ```powershell
-python src\model_1\analysis.py
-python src\model_2\analysis.py
-python src\model_3\analysis.py
-python src\model_4\analysis.py
-python src\model_5\analysis.py
+python src\pipelines\total_pipeline.py
 ```
 
-Clustering scripts require `data/gold/clustering_statcast_data.csv`:
+The full pipeline took about **5 hours** on the project computer because of the data volume and computationally intensive analyses. Expect substantial memory use and allow for runtime to vary by computer. This command is intended for running the complete project, while the final model pipeline above is the shorter route for reproducing the main model results.
+
+### Other focused pipelines
+
+The data engineering pipeline creates the Bronze, Silver, and task-specific Gold datasets without running analyses:
 
 ```powershell
-python src\clustering\kmeans.py
-python src\clustering\gmm.py
-python src\clustering\dbscan.py
+python src\pipelines\data_ingestion.py
 ```
 
-To run an individual classifier comparison, use its script under `src/ml_classification_model/` (for example `python src\ml_classification_model\logistic_regression.py`). These scripts require the classification train/test split produced by the pipeline's preprocessing stages. `src/hyperparameter_tuning/hyperparameter_tuning_nn.py` is a separate neural-network tuning experiment.
+Other pipeline entry points are available for focused EDA, classifier comparisons, hyperparameter tuning, threshold tuning, clustering, run-expectancy analysis, and feature importance under `src/pipelines/`.
 
-After running the final-model pipeline, the feature-importance scripts can be run separately:
-
-```powershell
-python src\feature_importance_final_model\light_gbm_builtin_importance.py
-python src\feature_importance_final_model\light_gbm_permutation_importance.py
-python src\feature_importance_final_model\light_gbm_shap_importance.py
-```
-
-All scripts should be run from the repository root because their input and output paths are relative to it.
+The pipelines retrieve Statcast data from Baseball Savant. The source may receive stat corrections or other historical updates, so rerunning a pipeline can result in very small differences from the results reported in this README and the project report. Run all commands from the repository root; the scripts use paths relative to it.
 
 ## Conclusion and overall takeaways
 
 This project built an end-to-end Statcast workflow that cleans pitch-level data, calculates contextual run-expectancy adjustments, compares handedness and pitch sequences, clusters pitch characteristics, and predicts the sign of change in run expectancy. The descriptive analyses show that adjusted run-expectancy differences vary by pitch category, pitch type, handedness matchup, and sequence, but these observational averages do not establish causal effects.
 
-For classification, LightGBM was selected as the final model after grouped cross-validation and threshold tuning. It achieved **0.800792 accuracy**, **0.752747 precision**, **0.775016 recall**, **0.763719 F1**, and **0.863345 ROC-AUC** on the held-out test set with a 0.46 decision threshold. Pitch location was the dominant predictive signal: `plate_x` and `plate_z` ranked first and second in built-in gain, permutation importance, and SHAP results. As a result, the model should not be treated as a pre-pitch predictor because it uses pitch-location and other post-release measurements.
+For classification, LightGBM was selected as the final model after grouped cross-validation and threshold tuning. It achieved **0.801657 accuracy**, **0.754605 precision**, **0.775603 recall**, **0.764960 F1**, and **0.863978 ROC-AUC** on the held-out test set with a 0.46 decision threshold. Pitch location was the dominant predictive signal: `plate_x` and `plate_z` ranked first and second across importance methods. As a result, the model should not be treated as a pre-pitch predictor because it uses pitch-location and other post-release measurements.
 
 The clustering experiments showed that the broad Fastball/Breaking/Offspeed structure is recoverable by K-Means and GMM, particularly with three clusters, but that increasing the cluster count or applying DBSCAN did not clearly reproduce the full set of known pitch names. Overall, the project demonstrates useful predictive and descriptive patterns in MLB pitch data while highlighting the importance of contextual baselines, group-level validation, model interpretation, and cautious conclusions from observational results.
 

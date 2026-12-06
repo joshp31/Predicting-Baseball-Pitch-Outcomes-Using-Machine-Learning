@@ -1,0 +1,5 @@
+AI Use Note 
+We used ChatGPT and GitHub Copilot as AI coding assistants throughout this project. These tools helped us 
+develop and review Python code, as well as improve the formatting, grammar, and clarity of the README, 
+report, and presentation. We reviewed and verified AI -generated code and tested it in VS Code. We are 
+responsible for the submitted work and understand the code, methodology, and results.  

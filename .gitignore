@@ -3,3 +3,6 @@
 
 # Data files
 /data/
+
+# Model checkpoints
+/results/final_model/lightgbm_final_model.pkl

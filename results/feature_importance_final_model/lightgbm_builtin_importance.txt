@@ -14,137 +14,137 @@ Split importance: Number of times a feature is used to split the data across all
 FEATURE IMPORTANCE RANKINGS
 -------------------------------------------------------
   1. plate_x
-     Gain: 303,891.22 (41.66%)
-     Splits: 1,133 (12.59%)
+     Gain: 316,772.25 (43.10%)
+     Splits: 1,173 (13.03%)
 
   2. plate_z
-     Gain: 281,298.44 (38.57%)
-     Splits: 1,127 (12.52%)
+     Gain: 273,576.02 (37.23%)
+     Splits: 1,132 (12.58%)
 
   3. pfx_x
-     Gain: 26,779.94 (3.67%)
-     Splits: 698 (7.76%)
+     Gain: 27,374.02 (3.72%)
+     Splits: 657 (7.30%)
 
   4. pfx_z
-     Gain: 25,040.22 (3.43%)
-     Splits: 599 (6.66%)
+     Gain: 24,953.99 (3.40%)
+     Splits: 659 (7.32%)
 
   5. strikes
-     Gain: 14,379.75 (1.97%)
-     Splits: 247 (2.74%)
+     Gain: 14,405.55 (1.96%)
+     Splits: 255 (2.83%)
 
   6. release_speed
-     Gain: 7,354.75 (1.01%)
-     Splits: 398 (4.42%)
+     Gain: 7,520.34 (1.02%)
+     Splits: 384 (4.27%)
 
-  7. spin_axis
-     Gain: 7,270.48 (1.00%)
-     Splits: 456 (5.07%)
+  7. pitch_type
+     Gain: 7,479.74 (1.02%)
+     Splits: 214 (2.38%)
 
-  8. pitch_type
-     Gain: 6,769.93 (0.93%)
-     Splits: 226 (2.51%)
+  8. spin_axis
+     Gain: 6,952.11 (0.95%)
+     Splits: 447 (4.97%)
 
   9. total_movement
-     Gain: 5,948.58 (0.82%)
-     Splits: 439 (4.88%)
+     Gain: 5,458.27 (0.74%)
+     Splits: 401 (4.46%)
 
- 10. release_spin_rate
-     Gain: 5,395.16 (0.74%)
-     Splits: 438 (4.87%)
+ 10. effective_speed
+     Gain: 5,272.21 (0.72%)
+     Splits: 388 (4.31%)
 
- 11. effective_speed
-     Gain: 4,806.30 (0.66%)
-     Splits: 360 (4.00%)
+ 11. release_spin_rate
+     Gain: 5,238.06 (0.71%)
+     Splits: 436 (4.84%)
 
  12. stand
-     Gain: 4,466.91 (0.61%)
-     Splits: 130 (1.44%)
-
- 13. previous_release_speed
-     Gain: 4,111.04 (0.56%)
-     Splits: 382 (4.24%)
-
- 14. velocity_difference
-     Gain: 4,048.79 (0.56%)
-     Splits: 370 (4.11%)
-
- 15. movement_difference
-     Gain: 3,591.68 (0.49%)
-     Splits: 348 (3.87%)
-
- 16. previous_total_movement
-     Gain: 3,324.48 (0.46%)
-     Splits: 335 (3.72%)
-
- 17. count
-     Gain: 3,205.77 (0.44%)
-     Splits: 184 (2.04%)
-
- 18. balls
-     Gain: 3,173.84 (0.44%)
-     Splits: 60 (0.67%)
-
- 19. release_extension
-     Gain: 2,548.98 (0.35%)
-     Splits: 254 (2.82%)
-
- 20. pitch_number
-     Gain: 1,948.16 (0.27%)
+     Gain: 4,417.64 (0.60%)
      Splits: 133 (1.48%)
 
+ 13. previous_release_speed
+     Gain: 4,176.85 (0.57%)
+     Splits: 401 (4.46%)
+
+ 14. count
+     Gain: 3,904.87 (0.53%)
+     Splits: 193 (2.14%)
+
+ 15. velocity_difference
+     Gain: 3,880.47 (0.53%)
+     Splits: 355 (3.94%)
+
+ 16. previous_total_movement
+     Gain: 3,388.45 (0.46%)
+     Splits: 332 (3.69%)
+
+ 17. movement_difference
+     Gain: 3,267.26 (0.44%)
+     Splits: 311 (3.46%)
+
+ 18. balls
+     Gain: 3,004.34 (0.41%)
+     Splits: 80 (0.89%)
+
+ 19. release_extension
+     Gain: 2,500.18 (0.34%)
+     Splits: 246 (2.73%)
+
+ 20. pitch_number
+     Gain: 2,165.23 (0.29%)
+     Splits: 155 (1.72%)
+
  21. two_strikes
-     Gain: 1,794.78 (0.25%)
-     Splits: 35 (0.39%)
+     Gain: 1,720.22 (0.23%)
+     Splits: 31 (0.34%)
 
  22. inning
-     Gain: 1,590.11 (0.22%)
-     Splits: 145 (1.61%)
+     Gain: 1,571.45 (0.21%)
+     Splits: 147 (1.63%)
 
  23. previous_pitch_type
-     Gain: 1,361.28 (0.19%)
-     Splits: 129 (1.43%)
+     Gain: 1,360.97 (0.19%)
+     Splits: 128 (1.42%)
 
- 24. p_throws
-     Gain: 1,182.62 (0.16%)
-     Splits: 57 (0.63%)
+ 24. handedness_matchup
+     Gain: 1,046.24 (0.14%)
+     Splits: 72 (0.80%)
 
- 25. on_3b
-     Gain: 921.18 (0.13%)
-     Splits: 63 (0.70%)
+ 25. p_throws
+     Gain: 988.46 (0.13%)
+     Splits: 49 (0.54%)
 
  26. runners_on_base
-     Gain: 770.41 (0.11%)
-     Splits: 66 (0.73%)
+     Gain: 682.97 (0.09%)
+     Splits: 58 (0.64%)
 
- 27. handedness_matchup
-     Gain: 761.79 (0.10%)
-     Splits: 45 (0.50%)
+ 27. outs_when_up
+     Gain: 440.33 (0.06%)
+     Splits: 41 (0.46%)
 
- 28. outs_when_up
-     Gain: 612.17 (0.08%)
-     Splits: 60 (0.67%)
+ 28. runners_in_scoring_position
+     Gain: 347.02 (0.05%)
+     Splits: 29 (0.32%)
 
- 29. same_pitch_type
-     Gain: 314.11 (0.04%)
-     Splits: 19 (0.21%)
+ 29. on_1b
+     Gain: 283.24 (0.04%)
+     Splits: 29 (0.32%)
 
- 30. runners_in_scoring_position
-     Gain: 304.03 (0.04%)
-     Splits: 28 (0.31%)
-
- 31. on_2b
-     Gain: 196.95 (0.03%)
-     Splits: 17 (0.19%)
-
- 32. on_1b
-     Gain: 195.70 (0.03%)
+ 30. same_pitch_type
+     Gain: 273.40 (0.04%)
      Splits: 18 (0.20%)
 
- 33. three_balls
-     Gain: 9.70 (0.00%)
-     Splits: 1 (0.01%)
+ 31. on_3b
+     Gain: 262.59 (0.04%)
+     Splits: 25 (0.28%)
 
- 34. bases_loaded
-     Gain: 0.00 (0.00%)
-     Splits: 0 (0.00%)
+ 32. on_2b
+     Gain: 164.94 (0.02%)
+     Splits: 16 (0.18%)
+
+ 33. bases_loaded
+     Gain: 31.01 (0.00%)
+     Splits: 3 (0.03%)
+
+ 34. three_balls
+     Gain: 30.76 (0.00%)
+     Splits: 2 (0.02%)

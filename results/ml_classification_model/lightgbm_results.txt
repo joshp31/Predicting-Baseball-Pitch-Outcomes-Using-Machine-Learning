@@ -14,59 +14,59 @@ Class weight: balanced
 Cross-validation: GroupKFold (5 folds)
 Grouping variable: game_pk
 Training dataset: data/gold/ml_classification_train.csv
-Training observations: 2,521,830
+Training observations: 2,521,583
 Training games: 11,643
 
 FOLD RESULTS
 --------------------------------------------------
 
 Fold 1
-Accuracy:  0.803879
-Precision: 0.767716
-Recall:    0.756668
-F1:        0.762152
-ROC-AUC:   0.863119
+Accuracy:  0.805406
+Precision: 0.769395
+Recall:    0.757845
+F1:        0.763576
+ROC-AUC:   0.864636
 
 Fold 2
-Accuracy:  0.805025
-Precision: 0.770411
-Recall:    0.757989
-F1:        0.764150
-ROC-AUC:   0.864642
+Accuracy:  0.805226
+Precision: 0.771027
+Recall:    0.757442
+F1:        0.764174
+ROC-AUC:   0.864528
 
 Fold 3
-Accuracy:  0.805760
-Precision: 0.770634
-Recall:    0.756462
-F1:        0.763483
-ROC-AUC:   0.864390
+Accuracy:  0.804877
+Precision: 0.771458
+Recall:    0.757534
+F1:        0.764433
+ROC-AUC:   0.864552
 
 Fold 4
-Accuracy:  0.803322
-Precision: 0.768645
-Recall:    0.754585
-F1:        0.761550
-ROC-AUC:   0.862902
+Accuracy:  0.804823
+Precision: 0.769479
+Recall:    0.757912
+F1:        0.763651
+ROC-AUC:   0.864729
 
 Fold 5
-Accuracy:  0.804589
-Precision: 0.768895
-Recall:    0.757610
-F1:        0.763211
-ROC-AUC:   0.863838
+Accuracy:  0.804391
+Precision: 0.770488
+Recall:    0.755739
+F1:        0.763042
+ROC-AUC:   0.863484
 
 AVERAGE CROSS-VALIDATION RESULTS
 --------------------------------------------------
-Mean Accuracy:  0.804515
-Mean Precision: 0.769260
-Mean Recall:    0.756663
-Mean F1:        0.762909
-Mean ROC-AUC:   0.863778
+Mean Accuracy:  0.804945
+Mean Precision: 0.770369
+Mean Recall:    0.757295
+Mean F1:        0.763775
+Mean ROC-AUC:   0.864386
 
 STANDARD DEVIATION ACROSS FOLDS
 --------------------------------------------------
-Accuracy Std:  0.000854
-Precision Std: 0.001106
-Recall Std:    0.001184
-F1 Std:        0.000936
-ROC-AUC Std:   0.000682
+Accuracy Std:  0.000351
+Precision Std: 0.000822
+Recall Std:    0.000798
+F1 Std:        0.000487
+ROC-AUC Std:   0.000456

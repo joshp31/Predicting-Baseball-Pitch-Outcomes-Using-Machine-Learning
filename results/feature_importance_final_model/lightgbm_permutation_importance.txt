@@ -5,7 +5,7 @@ Model: Final LightGBM Classifier
 Importance method: Permutation Importance
 Scoring metric: F1
 Classification threshold: 0.46
-Baseline F1: 0.764599
+Baseline F1: 0.766579
 Testing observations sampled: 50,000
 Permutation repetitions: 5
 Random state: 42
@@ -19,138 +19,138 @@ Negative values indicate that shuffling the feature improved F1 on average.
 
 PERMUTATION IMPORTANCE RANKINGS
 -------------------------------------------------------
-  1. plate_x
-     Mean F1 decrease: 0.180430
-     Standard deviation: 0.002391
+  1. plate_z
+     Mean F1 decrease: 0.181048
+     Standard deviation: 0.001533
 
-  2. plate_z
-     Mean F1 decrease: 0.179688
-     Standard deviation: 0.001048
+  2. plate_x
+     Mean F1 decrease: 0.179038
+     Standard deviation: 0.001208
 
   3. pfx_x
-     Mean F1 decrease: 0.010565
-     Standard deviation: 0.000349
+     Mean F1 decrease: 0.011828
+     Standard deviation: 0.000406
 
   4. pfx_z
-     Mean F1 decrease: 0.008495
-     Standard deviation: 0.000521
+     Mean F1 decrease: 0.008961
+     Standard deviation: 0.000394
 
   5. strikes
-     Mean F1 decrease: 0.006155
-     Standard deviation: 0.000432
+     Mean F1 decrease: 0.004373
+     Standard deviation: 0.000644
 
-  6. pitch_type
-     Mean F1 decrease: 0.002050
-     Standard deviation: 0.000565
+  6. stand
+     Mean F1 decrease: 0.002314
+     Standard deviation: 0.000260
 
-  7. stand
-     Mean F1 decrease: 0.001668
-     Standard deviation: 0.000264
+  7. pitch_type
+     Mean F1 decrease: 0.001316
+     Standard deviation: 0.000209
 
   8. spin_axis
-     Mean F1 decrease: 0.001463
-     Standard deviation: 0.000128
+     Mean F1 decrease: 0.001080
+     Standard deviation: 0.000227
 
-  9. pitch_number
-     Mean F1 decrease: 0.000697
-     Standard deviation: 0.000113
+  9. previous_total_movement
+     Mean F1 decrease: 0.000867
+     Standard deviation: 0.000348
 
- 10. velocity_difference
-     Mean F1 decrease: 0.000668
-     Standard deviation: 0.000330
+ 10. release_spin_rate
+     Mean F1 decrease: 0.000762
+     Standard deviation: 0.000290
 
  11. release_speed
-     Mean F1 decrease: 0.000624
-     Standard deviation: 0.000210
+     Mean F1 decrease: 0.000731
+     Standard deviation: 0.000554
 
- 12. effective_speed
-     Mean F1 decrease: 0.000587
-     Standard deviation: 0.000375
+ 12. two_strikes
+     Mean F1 decrease: 0.000650
+     Standard deviation: 0.000212
 
- 13. p_throws
-     Mean F1 decrease: 0.000453
-     Standard deviation: 0.000108
+ 13. previous_release_speed
+     Mean F1 decrease: 0.000650
+     Standard deviation: 0.000212
 
- 14. balls
-     Mean F1 decrease: 0.000419
-     Standard deviation: 0.000202
+ 14. pitch_number
+     Mean F1 decrease: 0.000580
+     Standard deviation: 0.000103
 
  15. count
-     Mean F1 decrease: 0.000419
-     Standard deviation: 0.000308
+     Mean F1 decrease: 0.000549
+     Standard deviation: 0.000214
 
- 16. previous_release_speed
-     Mean F1 decrease: 0.000356
-     Standard deviation: 0.000207
+ 16. velocity_difference
+     Mean F1 decrease: 0.000526
+     Standard deviation: 0.000217
 
  17. total_movement
-     Mean F1 decrease: 0.000318
-     Standard deviation: 0.000418
+     Mean F1 decrease: 0.000506
+     Standard deviation: 0.000350
 
- 18. previous_pitch_type
-     Mean F1 decrease: 0.000254
-     Standard deviation: 0.000249
+ 18. movement_difference
+     Mean F1 decrease: 0.000466
+     Standard deviation: 0.000212
 
- 19. previous_total_movement
-     Mean F1 decrease: 0.000186
-     Standard deviation: 0.000095
+ 19. outs_when_up
+     Mean F1 decrease: 0.000424
+     Standard deviation: 0.000291
 
- 20. handedness_matchup
-     Mean F1 decrease: 0.000174
-     Standard deviation: 0.000105
+ 20. release_extension
+     Mean F1 decrease: 0.000397
+     Standard deviation: 0.000297
 
- 21. movement_difference
-     Mean F1 decrease: 0.000137
-     Standard deviation: 0.000380
+ 21. same_pitch_type
+     Mean F1 decrease: 0.000326
+     Standard deviation: 0.000104
 
- 22. on_1b
-     Mean F1 decrease: 0.000102
-     Standard deviation: 0.000101
+ 22. effective_speed
+     Mean F1 decrease: 0.000310
+     Standard deviation: 0.000141
 
- 23. on_3b
-     Mean F1 decrease: 0.000092
-     Standard deviation: 0.000220
+ 23. runners_on_base
+     Mean F1 decrease: 0.000304
+     Standard deviation: 0.000116
 
- 24. runners_on_base
-     Mean F1 decrease: 0.000085
-     Standard deviation: 0.000173
+ 24. previous_pitch_type
+     Mean F1 decrease: 0.000270
+     Standard deviation: 0.000265
 
- 25. on_2b
-     Mean F1 decrease: 0.000068
-     Standard deviation: 0.000130
+ 25. p_throws
+     Mean F1 decrease: 0.000232
+     Standard deviation: 0.000210
 
- 26. three_balls
-     Mean F1 decrease: 0.000027
-     Standard deviation: 0.000015
+ 26. on_3b
+     Mean F1 decrease: 0.000232
+     Standard deviation: 0.000073
 
- 27. runners_in_scoring_position
-     Mean F1 decrease: 0.000006
-     Standard deviation: 0.000190
+ 27. handedness_matchup
+     Mean F1 decrease: 0.000219
+     Standard deviation: 0.000121
 
- 28. bases_loaded
-     Mean F1 decrease: 0.000000
-     Standard deviation: 0.000000
+ 28. runners_in_scoring_position
+     Mean F1 decrease: 0.000204
+     Standard deviation: 0.000080
 
- 29. outs_when_up
-     Mean F1 decrease: -0.000011
-     Standard deviation: 0.000189
+ 29. balls
+     Mean F1 decrease: 0.000141
+     Standard deviation: 0.000303
 
- 30. release_extension
-     Mean F1 decrease: -0.000065
-     Standard deviation: 0.000244
+ 30. bases_loaded
+     Mean F1 decrease: 0.000069
+     Standard deviation: 0.000035
 
- 31. two_strikes
-     Mean F1 decrease: -0.000084
-     Standard deviation: 0.000088
+ 31. inning
+     Mean F1 decrease: 0.000038
+     Standard deviation: 0.000131
 
- 32. same_pitch_type
-     Mean F1 decrease: -0.000155
-     Standard deviation: 0.000087
+ 32. three_balls
+     Mean F1 decrease: 0.000024
+     Standard deviation: 0.000039
 
- 33. release_spin_rate
-     Mean F1 decrease: -0.000169
-     Standard deviation: 0.000255
+ 33. on_2b
+     Mean F1 decrease: 0.000005
+     Standard deviation: 0.000136
 
- 34. inning
-     Mean F1 decrease: -0.000222
-     Standard deviation: 0.000206
+ 34. on_1b
+     Mean F1 decrease: 0.000001
+     Standard deviation: 0.000072

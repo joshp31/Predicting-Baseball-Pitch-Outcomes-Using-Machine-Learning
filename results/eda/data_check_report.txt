@@ -8,7 +8,7 @@ Total columns: 35
 
 MISSING VALUES
 ------------------------------------------------------------
-Total missing values: 16,924,714
+Total missing values: 16,924,411
 Columns containing missing values: 17
 
 DUPLICATE PITCHES
@@ -18,7 +18,7 @@ Duplicate pitch identifiers: 0
 
 TARGET DISTRIBUTION
 ------------------------------------------------------------
-Samples with valid target: 4,270,386
-Samples missing target: 14,047
-Class 0: 2,192,313 samples (51.34%) - Negative run expectancy change
-Class 1: 2,078,073 samples (48.66%) - Nonnegative run expectancy change
+Samples with valid target: 4,270,416
+Samples missing target: 14,017
+Class 0: 2,188,681 samples (51.25%) - Negative run expectancy change
+Class 1: 2,081,735 samples (48.75%) - Nonnegative run expectancy change

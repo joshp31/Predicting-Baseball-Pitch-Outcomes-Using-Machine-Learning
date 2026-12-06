@@ -18,104 +18,104 @@ Categorical feature contributions are aggregated across their one-hot encoded co
 
 SHAP FEATURE IMPORTANCE RANKINGS
 -------------------------------------------------------
-  1. plate_x
-     Mean absolute SHAP: 1.038894
+  1. plate_z
+     Mean absolute SHAP: 1.033032
 
-  2. plate_z
-     Mean absolute SHAP: 1.017946
+  2. plate_x
+     Mean absolute SHAP: 1.026048
 
-  3. pfx_x
-     Mean absolute SHAP: 0.114623
+  3. pfx_z
+     Mean absolute SHAP: 0.118958
 
-  4. pfx_z
-     Mean absolute SHAP: 0.114151
+  4. pfx_x
+     Mean absolute SHAP: 0.113071
 
   5. strikes
-     Mean absolute SHAP: 0.100975
+     Mean absolute SHAP: 0.095909
 
   6. pitch_type
-     Mean absolute SHAP: 0.077670
+     Mean absolute SHAP: 0.065579
 
-  7. total_movement
-     Mean absolute SHAP: 0.042938
+  7. stand
+     Mean absolute SHAP: 0.037712
 
-  8. stand
-     Mean absolute SHAP: 0.039799
+  8. total_movement
+     Mean absolute SHAP: 0.036166
 
-  9. pitch_number
-     Mean absolute SHAP: 0.030243
+  9. balls
+     Mean absolute SHAP: 0.029520
 
- 10. release_spin_rate
-     Mean absolute SHAP: 0.030067
+ 10. effective_speed
+     Mean absolute SHAP: 0.029151
 
  11. spin_axis
-     Mean absolute SHAP: 0.027490
+     Mean absolute SHAP: 0.027992
 
  12. inning
-     Mean absolute SHAP: 0.026489
+     Mean absolute SHAP: 0.027688
 
- 13. release_speed
-     Mean absolute SHAP: 0.026216
+ 13. pitch_number
+     Mean absolute SHAP: 0.027195
 
- 14. velocity_difference
-     Mean absolute SHAP: 0.024675
+ 14. release_spin_rate
+     Mean absolute SHAP: 0.026897
 
- 15. effective_speed
-     Mean absolute SHAP: 0.024580
+ 15. release_speed
+     Mean absolute SHAP: 0.026296
 
- 16. balls
-     Mean absolute SHAP: 0.022837
+ 16. previous_release_speed
+     Mean absolute SHAP: 0.022417
 
- 17. two_strikes
-     Mean absolute SHAP: 0.019498
+ 17. previous_pitch_type
+     Mean absolute SHAP: 0.019971
 
- 18. movement_difference
-     Mean absolute SHAP: 0.019441
+ 18. velocity_difference
+     Mean absolute SHAP: 0.019651
 
- 19. count
-     Mean absolute SHAP: 0.019431
+ 19. outs_when_up
+     Mean absolute SHAP: 0.019316
 
- 20. outs_when_up
-     Mean absolute SHAP: 0.018567
+ 20. two_strikes
+     Mean absolute SHAP: 0.018620
 
- 21. previous_pitch_type
-     Mean absolute SHAP: 0.017656
+ 21. count
+     Mean absolute SHAP: 0.017497
 
- 22. previous_release_speed
-     Mean absolute SHAP: 0.017535
+ 22. movement_difference
+     Mean absolute SHAP: 0.016156
 
  23. previous_total_movement
-     Mean absolute SHAP: 0.016242
+     Mean absolute SHAP: 0.014784
 
- 24. on_3b
-     Mean absolute SHAP: 0.014405
+ 24. p_throws
+     Mean absolute SHAP: 0.014293
 
  25. release_extension
-     Mean absolute SHAP: 0.012443
+     Mean absolute SHAP: 0.011803
 
- 26. p_throws
-     Mean absolute SHAP: 0.012393
+ 26. handedness_matchup
+     Mean absolute SHAP: 0.011788
 
- 27. handedness_matchup
-     Mean absolute SHAP: 0.012011
+ 27. same_pitch_type
+     Mean absolute SHAP: 0.011716
 
- 28. same_pitch_type
-     Mean absolute SHAP: 0.010588
+ 28. runners_on_base
+     Mean absolute SHAP: 0.009952
 
- 29. runners_on_base
-     Mean absolute SHAP: 0.010352
+ 29. on_2b
+     Mean absolute SHAP: 0.003394
 
  30. runners_in_scoring_position
-     Mean absolute SHAP: 0.007285
+     Mean absolute SHAP: 0.003172
 
  31. on_1b
-     Mean absolute SHAP: 0.004504
+     Mean absolute SHAP: 0.003149
 
- 32. on_2b
-     Mean absolute SHAP: 0.001923
+ 32. on_3b
+     Mean absolute SHAP: 0.002887
 
- 33. three_balls
-     Mean absolute SHAP: 0.000231
+ 33. bases_loaded
+     Mean absolute SHAP: 0.000418
 
- 34. bases_loaded
-     Mean absolute SHAP: 0.000000
+ 34. three_balls
+     Mean absolute SHAP: 0.000259
