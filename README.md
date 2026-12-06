@@ -326,7 +326,7 @@ python -m pip install --upgrade pip
 python -m pip install -r requirements.txt
 ```
 
-### Recommended command for grading: final model pipeline
+### Run the final model pipeline
 
 To reproduce the final classification model and its test results, run:
 
@@ -334,7 +334,17 @@ To reproduce the final classification model and its test results, run:
 python src\pipelines\final_model_pipeline.py
 ```
 
-This is the recommended pipeline for the grader. It retrieves Statcast data, builds the classification datasets and game-level train/test split, trains the selected LightGBM model with the already selected hyperparameters and threshold, and saves the fitted model and test results under `results/final_model/`. It skips hyperparameter and threshold tuning to avoid repeating those longer experiments. On the project computer, it took about **20 minutes** to run. Internet access is required, and runtime can vary with hardware and network conditions.
+This retrieves Statcast data, builds the classification datasets and game-level train/test split, trains the selected LightGBM model with the already selected hyperparameters and threshold, and saves the fitted model and test results under `results/final_model/`. It skips hyperparameter and threshold tuning to avoid repeating those longer experiments. On the project computer, it took about **20 minutes** to run. Internet access is required, and runtime can vary with hardware and network conditions.
+
+### Run the final model test script with downloaded data
+
+If you downloaded the project data from the public Google Drive folder described earlier and placed it under `data/`, run the final-model test script from the repository root:
+
+```powershell
+python src\final_model\light_gbm_final_test.py
+```
+
+The script uses the imported `data/gold/ml_classification_train.csv` and `data/gold/ml_classification_test.csv` files to train the final LightGBM model and evaluate it on the test set. It saves the model and test results under `results/final_model/`.
 
 ### Run the complete project
 
